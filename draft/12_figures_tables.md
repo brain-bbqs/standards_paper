@@ -119,11 +119,11 @@ Psych-DS teams* [TODO-C17].
 | EEG / MEG / iEEG, standalone | ✓ (combined studies) | ✓ (recommended) | — | EDF as interchange format |
 | MRI / fMRI / PET | — | ✓ (recommended) | — | |
 | Optogenetic / electrical stimulation | ✓ (recommended) | — | — | |
-| Raw behavioral video | ✓ (linked MP4 etc.) | ext. (proposals in progress) | ✓ (raw folder) | |
+| Raw behavioral video | ✓ (linked MP4 etc.) | ext. (BEP047) | ✓ (raw folder) | |
 | Pose / motion tracking | ✓ (ndx-pose) | ✓ (Motion-BIDS) | tabular only | |
 | Eye tracking | ✓ | ✓ (since BIDS 1.11) | tabular only | |
 | Wearable sensors | ✓ (TimeSeries) | ✓ (physio recordings) | ✓ (CSV) | |
-| Audio / vocalizations | ✓ (TimeSeries + intervals) | — | — | |
+| Audio / vocalizations | ✓ (TimeSeries + intervals) | ext. (BEP047) | — | |
 | Structured tasks / events | ✓ (core events since NWB 2.10; ndx-structured-behavior) | ✓ (task events) | — | HED in both |
 | Questionnaires / surveys | — | partial | ✓ (recommended) | |
 | EMG | — | ✓ (since BIDS 1.11) | — | |

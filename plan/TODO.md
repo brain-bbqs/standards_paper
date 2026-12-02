@@ -137,10 +137,10 @@ Rebuild generated figures with `make figures`.
       geometry (D8), the data groups and paths (Table 3), and the status of each in-progress item (NWBEPs, BEPs,
       Neuro Termsets, BIDS PR #2367, Psych-DS extensions; status as of the Oct 2026 forum). Check with the
       BBQS WG and the NWB, BIDS, and Psych-DS teams (C17, C37); recheck status before submission *(OR, WG)*.
-      Table 3 follow-ups the figure raises: raw video and audio in BIDS → "ext. (BEP047)"; questionnaires in
-      BIDS "partial" (phenotype/); a row or note for multi-subject data (ndx-multisubjects, planned BEP).
-      NWB box: OR suggested listing pupil tracking (review of PR #8); the box names data groups ("behavior"),
-      not core types such as EyeTracking and PupilTracking, so decide on one level of detail.
+      Table 3 follow-ups the figure raises: questionnaires in BIDS "partial" (phenotype/); a row or note for
+      multi-subject data (ndx-multisubjects, planned BEP). NWB box: OR suggested listing pupil tracking (review
+      of PR #8); the box names data groups ("behavior"), not core types such as EyeTracking and PupilTracking,
+      so decide on one level of detail.
 - [ ] **F8** Suppl. Table S1 (in `draft/12_figures_tables.md`): review the layer contributions
       with a FAIR expert (C6); export as a spreadsheet for the supplement *(core, Claude)*.
 
@@ -164,14 +164,14 @@ Rebuild generated figures with `make figures`.
 | C14 | 6 | EMBER privacy levels; many projects record identifiable human data | EMBER documentation; aggregate count of human projects with video or audio | teams (EMBER); Claude for count |
 | C15 | 6, 7 | BEP032 would bring NWB into BIDS | Not in a released BIDS version as of v1.11.2 (2026-09-29; checked against the BIDS changelog on 2026-10-17). Draft specification in bids-specification PR #2307. Cite the BEP032 page or pull request; update Sections 6, 7, and 8 if it is released before submission | Claude; teams |
 | C16 | 6 | HED for NWB via ndx-hed; "one of few annotation systems that work across standards" | ndx-hed citation; soften or support "one of few" | Claude; teams (HED) |
-| C17 | 7 | Table 3 entries | Check by NWB/BIDS/Psych-DS teams (A4); BIDS status for video (BEP044, issue 1771), audio, GPS | teams; Claude for web check |
+| C17 | 7 | Table 3 entries | Check by NWB/BIDS/Psych-DS teams (A4); BIDS status for GPS. Video and audio of behaving subjects (BEP047) and stimuli (BEP044) completed BIDS community review in November 2026 (bids-specification issue #2568) but are not yet released; update Table 3, Fig. 5, and the guideline when they are | teams; Claude for web check |
 | C18 | 7 | Store pose with ndx-pose or Motion-BIDS | Does Motion-BIDS suit 2D/3D pose from video (it targets motion capture)? Cite ndx-pose | Claude; teams |
 | C19 | 7 | Synchronization must be documented; cannot be reconstructed afterwards | Citation or soften; does any standard define clock-alignment metadata? | core; Claude for search |
 | C20 | 7 | Behavior ontologies (NBO) exist but are rarely used in BBQS | Cite NBO; check other behavior vocabularies; inventory shows one award considering NBO | Claude |
 | C21 | 7 | Large and continuous recordings (split raw/processed; multi-day data) | Guideline section is unfinished; needs WG content | WG |
 | C22 | 7 | Early standardization is cheaper than conversion at the end | Citation or soften | Claude |
 | C23 | 8, Methods | Behavior × guideline coverage (`analysis/behavior_coverage.csv`) | Check coding against the guideline; "cognitive tasks" Psych-DS entry is TODO in the guideline although Psych-DS lists task data; truncated "reproductive b" entry may be a 4th award | Claude; WG |
-| C24 | 8 | Technologies without guidance (force plates, VR, home cage, coding software, thermal, smart devices) | EMG (BEP042) and eye tracking (BEP020) are in BIDS since v1.11.0 (2026-02-04). YOH reports adding both to the guideline's Google Doc (review of standards_paper PR #8, 2026-12-02), so Section 8 no longer lists EMG. Before submission, port this to `bbqs-standards/content/guidelines/index.md` (EMG still "TODO", with BEP042 "working on" it; eye movements in BIDS "TODO") or cite a guideline release that has it, and update the guideline version in Methods (2026-10-09). Then check Table 3 (NWB cell for EMG; wearable sensors and audio have "✓ (TimeSeries)") and update `analysis/behavior_coverage.csv` (eye movements, BIDS) and Fig. 4c | YOH; WG; Claude |
+| C24 | 8 | Technologies without guidance (force plates, VR, home cage, coding software, thermal, smart devices) | EMG (BEP042) and eye tracking (BEP020) are in BIDS since v1.11.0 (2026-02-04). The matching guideline update (also BEP044, BEP047) is proposed in bbqs-standards from branch con/bids-1.11-beps of yarikoptic/bbqs-standards; it supersedes YOH's edits to the older Google Doc (PR #8 review). Once the WG merges it: update the `bbqs-standards` submodule and the guideline version in Methods (2026-10-09), recode `analysis/behavior_coverage.csv` (BIDS for eye movements and vocalizations) and Fig. 4c, and check Table 3 (NWB cell for EMG; wearable sensors and audio have "✓ (TimeSeries)") | YOH; WG; Claude |
 | C25 | 4, 8, Methods | Knowledge-graph results, counted per connection (pair of technologies; decided 2026-10-09): 72 technologies, 122 relationships forming 110 connections; 88/110 connect layers; 52/110 involve shared infrastructure; 26 of 58 domain-specific connections cross communities, 23 of them through BIDS, NWB, HED, or EMBER (BIDS alone in 14). Two of the 26 are generic RRID "related to" links (BossDB–EMBER, DANDI–EMBER) whose meaning is unconfirmed | Resolve `knowledge_graph/TODO.md` 1.1–1.3 and D10, then update the numbers (`knowledge_graph/output/stats.md`) | core; Claude for re-run |
 | C26 | 4 | Many documented relationships are not recorded in registries | Do not state a number until the FAIRsharing relations are complete (`knowledge_graph/TODO.md` 1.1); some "missing" relations may only be missing from the REST API. Decide whether we submit the missing relationships to FAIRsharing/RRID ourselves (and say so in the paper) or leave it to the technology teams | OR (FAIRsharing contact) |
 | C27 | 8 | LinkML as a bridge; Psych-DS is defined in LinkML; NWB schema being expressed in LinkML; exploratory LinkML work for BIDS | Cite LinkML; cite the NWB-in-LinkML effort(s) and the BIDS LinkML exploration (OR to name which projects to cite and how to describe their status) | OR, Claude |
@@ -204,6 +204,7 @@ are in `knowledge_graph/TODO.md`, section 0.
 
 | Date | Item | Resolution |
 |---|---|---|
+| 2026-12-02 | F10 Table 3 follow-up | BIDS for raw behavioral video and for audio: "ext. (BEP047)" (PR #8) |
 | 2026-10-09 | Pivot | Map of the ecosystem first, then recommendations for BBQS (`plan/paper_plan.md` §1) |
 | 2026-10-09 | D1 Journal | Scientific Data, article type "Article". No word limit; Methods unlimited; abstract ≤170 words; ≤8 figures, ≤10 tables; legends ≤350 words in total; title ≤110 characters without colons, parentheses, or uncommon acronyms; required statements (Data/Code Availability, contributions, competing interests, funding, ethics) in `draft/10_statements.md`; Nature reference style with DOIs; data/code sharing required where relevant to results |
 | 2026-10-09 | D7 Title | "Navigating neuroscience data standards for multimodal brain behavior quantification and synchronization" (103 characters) |
