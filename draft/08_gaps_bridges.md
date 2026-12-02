@@ -15,10 +15,9 @@ Comparing these entries with the behaviors BBQS projects actually record
   representation in any of the three standards**.
 - **Locomotion and movement** (16 awards) and **gait** (5) can be stored as positions or pose over time,
   but there is no agreed representation of the derived measures (bouts, speeds, stride parameters).
-- Recording technologies including **EMG, force plates, virtual reality systems, automated home-cage
+- Recording technologies including **force plates, virtual reality systems, automated home-cage
   monitoring, behavioral coding software, thermal imaging, and smartphone or smart-device data** lack
-  guidance. BIDS has supported EMG since version 1.11 [REF: BIDS v1.11], but the guideline does not
-  yet cover it [TODO-C24].
+  guidance [TODO-C24].
 
 In short, the standards support the *raw signals* of behavior well, including video, positions, time
 series, and events, but not yet the *behavioral constructs* that BBQS projects study, which are

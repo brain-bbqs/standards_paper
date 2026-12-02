@@ -7,10 +7,10 @@ Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below
 ## How to use this list
 
 - Tick `[x]` when done and move the item to **6. Resolved** with a one-line note and date.
-- **Owner** says who has to act: **OR** (Oliver Rübel), **core** (core writing team), **authors**
-  (all co-authors), **WG** (BBQS Data Standards Working Group), **BBQS** (BARD.CC / DCAIC / program
-  staff), **teams** (NWB, BIDS, Psych-DS, HED, EMBER, DANDI maintainers), **Claude** (can be done by
-  Claude on request, e.g., literature or web checks, text edits, scripts).
+- **Owner** says who has to act: **OR** (Oliver Rübel), **YOH** (Yaroslav Halchenko), **core** (core
+  writing team), **authors** (all co-authors), **WG** (BBQS Data Standards Working Group), **BBQS**
+  (BARD.CC / DCAIC / program staff), **teams** (NWB, BIDS, Psych-DS, HED, EMBER, DANDI maintainers),
+  **Claude** (can be done by Claude on request, e.g., literature or web checks, text edits, scripts).
 - In the draft, `[TODO-Cn]` marks a claim listed in section 4, and `[REF: …]` a citation still to be
   inserted (see `draft/13_references.md`).
 - Run `make check` after editing. It reports claim markers without an entry, entries without a marker,
@@ -139,6 +139,8 @@ Rebuild generated figures with `make figures`.
       BBQS WG and the NWB, BIDS, and Psych-DS teams (C17, C37); recheck status before submission *(OR, WG)*.
       Table 3 follow-ups the figure raises: raw video and audio in BIDS → "ext. (BEP047)"; questionnaires in
       BIDS "partial" (phenotype/); a row or note for multi-subject data (ndx-multisubjects, planned BEP).
+      NWB box: OR suggested listing pupil tracking (review of PR #8); the box names data groups ("behavior"),
+      not core types such as EyeTracking and PupilTracking, so decide on one level of detail.
 - [ ] **F8** Suppl. Table S1 (in `draft/12_figures_tables.md`): review the layer contributions
       with a FAIR expert (C6); export as a spreadsheet for the supplement *(core, Claude)*.
 
@@ -169,7 +171,7 @@ Rebuild generated figures with `make figures`.
 | C21 | 7 | Large and continuous recordings (split raw/processed; multi-day data) | Guideline section is unfinished; needs WG content | WG |
 | C22 | 7 | Early standardization is cheaper than conversion at the end | Citation or soften | Claude |
 | C23 | 8, Methods | Behavior × guideline coverage (`analysis/behavior_coverage.csv`) | Check coding against the guideline; "cognitive tasks" Psych-DS entry is TODO in the guideline although Psych-DS lists task data; truncated "reproductive b" entry may be a 4th award | Claude; WG |
-| C24 | 8 | Technologies without guidance (EMG, force plates, VR, home cage, coding software, thermal, smart devices); EMG supported in BIDS since v1.11.0 (BEP042; released in v1.11.0, 2026-02-04) | Check the NWB status for EMG (Table 3 keeps "—"); ask the WG to add EMG and BIDS eye tracking (BEP020, also in v1.11.0) to the guideline, then update `analysis/behavior_coverage.csv` (eye movements, BIDS) and Fig. 4c | Claude; teams; WG |
+| C24 | 8 | Technologies without guidance (force plates, VR, home cage, coding software, thermal, smart devices) | EMG (BEP042) and eye tracking (BEP020) are in BIDS since v1.11.0 (2026-02-04). YOH reports adding both to the guideline's Google Doc (review of standards_paper PR #8, 2026-12-02), so Section 8 no longer lists EMG. Before submission, port this to `bbqs-standards/content/guidelines/index.md` (EMG still "TODO", with BEP042 "working on" it; eye movements in BIDS "TODO") or cite a guideline release that has it, and update the guideline version in Methods (2026-10-09). Then check Table 3 (NWB cell for EMG; wearable sensors and audio have "✓ (TimeSeries)") and update `analysis/behavior_coverage.csv` (eye movements, BIDS) and Fig. 4c | YOH; WG; Claude |
 | C25 | 4, 8, Methods | Knowledge-graph results, counted per connection (pair of technologies; decided 2026-10-09): 72 technologies, 122 relationships forming 110 connections; 88/110 connect layers; 52/110 involve shared infrastructure; 26 of 58 domain-specific connections cross communities, 23 of them through BIDS, NWB, HED, or EMBER (BIDS alone in 14). Two of the 26 are generic RRID "related to" links (BossDB–EMBER, DANDI–EMBER) whose meaning is unconfirmed | Resolve `knowledge_graph/TODO.md` 1.1–1.3 and D10, then update the numbers (`knowledge_graph/output/stats.md`) | core; Claude for re-run |
 | C26 | 4 | Many documented relationships are not recorded in registries | Do not state a number until the FAIRsharing relations are complete (`knowledge_graph/TODO.md` 1.1); some "missing" relations may only be missing from the REST API. Decide whether we submit the missing relationships to FAIRsharing/RRID ourselves (and say so in the paper) or leave it to the technology teams | OR (FAIRsharing contact) |
 | C27 | 8 | LinkML as a bridge; Psych-DS is defined in LinkML; NWB schema being expressed in LinkML; exploratory LinkML work for BIDS | Cite LinkML; cite the NWB-in-LinkML effort(s) and the BIDS LinkML exploration (OR to name which projects to cite and how to describe their status) | OR, Claude |
