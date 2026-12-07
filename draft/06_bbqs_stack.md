@@ -2,59 +2,22 @@
 
 *(target ~700 words; Fig. 5)*
 
-BBQS has converged on a small set of standards that together cover the layers of the map (Fig. 5).
-The BBQS Data Standards Working Group selected them because they are open, community-governed,
-supported by the BRAIN Initiative, accepted by the EMBER archive, and extensible [TODO-C13].
+**BBQS has converged on a small set of standards that together cover the layers of the map (Fig. 5).** The BBQS Data Standards Working Group selected them because they are open, community-governed, supported by the BRAIN Initiative, accepted by the EMBER archive, and extensible [TODO-C13]. Taken together, this enables standardization and dissemination of complex multimodal brain-behavior datasets from both animals and humans (which has been an ongoing community challenge).
 
-**EMBER (archive).** The Ecosystem for Multi-modal Brain-behavior Experimentation and Research (EMBER)
-is the designated archive for BBQS data [REF: EMBER]. It accepts NWB, BIDS, Psych-DS, and DANDI-layout
-datasets and supports several privacy levels, which matters because many BBQS projects record
-identifiable human data such as faces and voices [TODO-C14]. Projects whose data also fit other
-community archives, such as DANDI for neurophysiology or OpenNeuro and NEMAR for imaging and EEG, can
-benefit from those archives' tools, but BBQS deposits go to EMBER.
+**EMBER (archive). The Ecosystem for Multi-modal Brain-behavior Experimentation and Research (EMBER) is the designated archive for BBQS data [REF: EMBER].** It accepts NWB, BIDS, Psych-DS, and DANDI-layout datasets and supports several privacy levels ranging from publicly accessible to controlled access of PHI/PII data, which matters because many BBQS projects record identifiable human data such as faces and voices [TODO-C14]. Projects whose data also fit other community archives, such as DANDI for neurophysiology or OpenNeuro and NEMAR for imaging and EEG, can benefit from those archives' tools, but BBQS datasets are supported by EMBER. EMBER organizes these datasets into projects, which help aggregate code and data stored in different datasets or at different levels of control. 
 
-**NWB (file organization standard for neurophysiology and synchronized behavior).** NWB stores the data
-of one recording session in one file, including neural recordings (extracellular and intracellular
-electrophysiology, optical physiology), stimuli, behavioral time series (positions, pose, eye tracking),
-events, trials, and rich metadata about subjects, devices, and processing [REF: Rübel 2022]. Because
-everything shares one timeline within the file, NWB is well suited to experiments in which behavior must
-be precisely aligned with neural activity. Video is stored in standard formats such as MP4 and
-referenced from the NWB file. NWB is defined in the HDMF schema language and stored in HDF5 or Zarr.
+**NWB (file organization standard for neurophysiology and synchronized behavior).** NWB stores the data of one recording session in one file, including neural recordings (extracellular and intracellular electrophysiology, optical physiology), stimuli, behavioral time series (positions, pose, eye tracking), events, trials, and rich metadata about subjects, devices, and processing [REF: Rübel 2022]. Because everything shares one timeline within the file, NWB is well suited to experiments in which behavior must be precisely aligned with neural activity. Video is stored in standard formats such as MP4 and referenced from the NWB file. NWB is defined in the HDMF schema language and stored in HDF5 or Zarr. Several extensions are in use for the community including NDX-Pose (skeleton and pose estimation from video), NDX-Multisubjects (simultaneous recordings of interacting subjects), and NDX-Wearables (helper classes for wearables data).
 
-**BIDS (dataset organization for imaging, EEG, and multi-subject studies).** BIDS organizes the files of
-a whole study into a predictable folder hierarchy with key metadata encoded in file names and JSON and
-TSV sidecars [REF: Gorgolewski 2016]. Beyond MRI it covers EEG, MEG, iEEG, PET, microscopy, motion
-capture, EMG, and eye tracking, as well as behavioral experiments and task events [REF: EEG-BIDS,
-MEG-BIDS, iEEG-BIDS, Microscopy-BIDS, Motion-BIDS]. EMG and eye tracking were added in version 1.11
-[REF: BIDS v1.11]. BIDS already allows NWB files for iEEG, and a proposed BIDS extension for
-microelectrode electrophysiology (BEP032) would extend this to microelectrode recordings [TODO-C15].
+**HED (event annotation).** The Hierarchical Event Descriptors provide a vocabulary and grammar for annotating what happened during an experiment, such as stimuli, actions, and their context, in a machine-readable way [REF: Robbins 2022]. HED is integrated in BIDS and available for NWB through an extension (ndx-hed), which makes it one of the few annotation systems that works across the BBQS standards [TODO-C16].
 
-**Psych-DS (dataset organization for psychological and tabular behavioral data).** Psych-DS is a
-BIDS-inspired standard for tabular psychological and behavioral data such as questionnaires, task
-responses, reaction times, and demographic information [REF: Psych-DS]. It requires CSV data files, a
-dataset-level JSON metadata file that defines every variable, and validation; it is defined in LinkML.
-It fits BBQS projects whose behavioral measures are mainly tables, especially in humans.
+**BIDS (dataset organization for imaging, EEG, and multi-subject studies).** BIDS organizes the files of a whole study into a predictable folder hierarchy with key metadata encoded in file names and JSON and TSV sidecars [REF: Gorgolewski 2016]. Beyond MRI it covers EEG, MEG, iEEG, PET, microscopy, and motion capture, as well as behavioral experiments and task events [REF: EEG-BIDS, MEG-BIDS, iEEG-BIDS, Microscopy-BIDS, Motion-BIDS]. BIDS can include NWB files for some modalities, and a BIDS extension for microelectrode electrophysiology (BEP032) brings NWB data into BIDS datasets [TODO-C15]. BIDS-Study provides a method for aggregating BIDS datasets into more complicated multi-dataset structures. 
 
-**DANDI layout (archive-specific dataset organization).** For datasets that consist only of NWB files,
-the DANDI layout provides a simplified, BIDS-inspired organization with one folder per subject and one
-NWB file per session, named by subject, session, and modality [REF: DANDI docs]. It is supported by
-EMBER as well as DANDI.
+**Psych-DS (dataset organization for psychological and tabular behavioral data).** Psych-DS is a BIDS-inspired standard for tabular psychological and behavioral data such as questionnaires, task responses, reaction times, and demographic information [REF: Psych-DS]. It requires CSV data files, a dataset-level JSON metadata file that defines every variable, and validation; it is defined in LinkML. It fits BBQS projects whose behavioral measures are mainly tables, especially in humans.
 
-**HED (event annotation).** The Hierarchical Event Descriptors provide a vocabulary and grammar for
-annotating what happened during an experiment, such as stimuli, actions, and their context, in a
-machine-readable way [REF: Robbins 2022]. HED is integrated in BIDS and available for NWB through an
-extension (ndx-hed), which makes it one of the few annotation systems that works **across** the BBQS
-standards [TODO-C16].
+**DANDI layout (archive-specific dataset organization).** For datasets that consist only of NWB files, the DANDI layout provides a simplified, BIDS-inspired organization with one folder per subject and one NWB file per session, named by subject, session, and modality [REF: DANDI docs]. It is supported by EMBER (in the EMBER-DANDI subsystem, which is a separately maintained instance of DANDI) as well as DANDI.
 
-**Terminologies.** For common metadata, BBQS recommends established terminologies such as the NCBI
-Taxonomy for species, brain atlases (e.g., the Allen Mouse Brain Common Coordinate Framework) for
-anatomical locations, and the Cell Ontology for cell types [REF: Federhen 2012; Wang 2020; Cell
-Ontology].
+**EMBER Project (archive-specific project organization).** For complex multi-site and multi-study projects with varying levels of access controls, data will be most naturally stored in discrete EMBER-DANDI datasets, with additional controlled access EMBER-Vault datasets. In addition, there may be supporting or preceeding datasets in other archives such as DANDI, OpenNeuro or NEMAR. In addition, key products such as papers and codebases may be available. The EMBER Project metadata structure provides a means to unify these sources and promote joint access. This is also the basis for Project pages on the EMBER portal. Ongoing work is harmonizing this metadatastructure with BIDS-study to promote reuse. 
 
-Seen on the map, the BBQS stack is complete in the vertical
-direction. Each layer has at least one recommended technology, and the technologies are connected (EMBER
-accepts NWB, BIDS, and Psych-DS; NWB uses HDF5/Zarr and HDMF; Psych-DS uses CSV and LinkML; BIDS uses
-JSON/TSV and can include NWB). The gaps are horizontal, between technologies in the same layer
-from different communities. For example, NWB, BIDS, and Psych-DS represent shared concepts such as 
-behavioral events in different ways, without mappings between them, and the outputs of 
-behavior-tracking tools must be converted before they fit any of the three (Section 8).
+**Terminologies.** For common metadata, BBQS recommends established terminologies such as the NCBI Taxonomy for species, brain atlases (e.g., the Allen Mouse Brain Common Coordinate Framework) for anatomical locations, and the Cell Ontology for cell types [REF: Federhen 2012; Wang 2020; Cell Ontology].
+
+Seen on the map, the BBQS stack is complete in the vertical direction. Each layer has at least one recommended technology, and the technologies are connected (EMBER accepts NWB, BIDS, and Psych-DS; NWB uses HDF5/Zarr and HDMF; Psych-DS uses CSV and LinkML; BIDS uses JSON/TSV and can include NWB). The gaps are horizontal, between technologies in the same layer from different communities. For example, NWB, BIDS, and Psych-DS represent shared concepts such as behavioral events in different ways, without mappings between them, and the outputs of behavior-tracking tools must be converted before they fit any of the three (Section 8).
