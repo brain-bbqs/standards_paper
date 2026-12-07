@@ -42,9 +42,12 @@ comes from the `bbqs-standards` submodule, so clone with `git clone --recurse-su
 Modern); symbols it lacks (✓, ●, ○, →, ≤) are mapped to LaTeX symbols in `tools/pdf/header.tex`, and the
 build fails if the draft uses another character the font does not have.
 
-Source materials (poster, guideline, BBQS inventory, BRAIN KB documents) are not part of this repository
-and are maintained in the BBQS google drive. Online resources:
+Source materials (poster, BBQS inventory, BRAIN KB documents) are not part of this repository and are
+maintained in the BBQS google drive. The BBQS guideline is maintained in
+[brain-bbqs/bbqs-standards](https://github.com/brain-bbqs/bbqs-standards) (the `bbqs-standards`
+submodule). Online resources:
 
 - BBQS Working groups: https://brain-bbqs.org/working-groups
-- BBQS Standards Guide: https://docs.google.com/document/d/1vIJ01La9G76FfGywS3IbG4o1GR4qquS31MoJ2B4_4os/edit?tab=t.0#heading=h.8n78hvh4fohm
+- BBQS Standards Guide: https://github.com/brain-bbqs/bbqs-standards/blob/main/content/guidelines/index.md
+  (it replaces the earlier Google Doc, which is no longer maintained)
 - BBQS standards poster (SfN 2025): https://zenodo.org/records/18333008
