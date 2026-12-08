@@ -129,6 +129,46 @@ Psych-DS teams* [TODO-C17].
 | EMG | — | ✓ (since BIDS 1.11) | — | |
 | Social interactions, feeding, facial expressions, home-cage monitoring, VR, force plates | — | — | — | **Gaps** (Section 8) |
 
+
+## Table 3 - Alternate
+
+**Table 3. Recommended data standards for common neuroscience and behavioral data types.**
+
+This table provides general guidance for selecting NWB, BIDS, and Psych-DS based on the types of data collected. Recommendations reflect the availability of dedicated, modality-specific representations and more flexible generic representations. These recommendations are not prescriptive, and the standards are not mutually exclusive. A dataset may combine dedicated and generic representations within a single standard or across multiple standards to preserve data quality, facilitate reuse, and minimize unnecessary transformation of the original data.
+
+**Legend:**
+
+- **D** = Dedicated support through a core schema or established extension.
+- **G** = Generic support through general-purpose structures (e.g., time series, tabular data, or event representations).
+- **P** = Proposed or developing support.
+- **—** = No established representation identified.
+- **★** = Generally recommended standard for the specified data type.
+
+| Data type | NWB | BIDS | Psych-DS | Notes |
+|---|---|---|---|---|
+| Extracellular ephys (spikes, LFP) | D ★ | P (BEP032) | — | |
+| Intracellular ephys (patch clamp) | D ★ | — | — | |
+| Calcium / optical physiology | D ★ | — | — | |
+| EEG / MEG / iEEG | D/G | D ★ | - | NWB may be preferable in multimodal studies; EDF as interchange format |
+| MRI / fMRI / PET | — | D ★ | — | |
+| Optogenetic / electrical stimulation | D ★ | G | - | Generic event and stimulation parameter representations |
+| Raw behavioral video | D | P (BEP047) | G | NWB supports externally linked video; Psych-DS permits raw-file preservation |
+| Pose / motion tracking | D/G (ndx-pose, SpatialSeries) | D (Motion-BIDS) | G | Psych-DS for tabular coordinates and features |
+| Eye tracking | D | D | G | |
+| Wearable sensors | G | G | G | NWB - TimeSeries, BIDS - physio, Psych-DS - csv |
+| Audio / vocalizations | D/G (ndx-sound, TimeSeries) | P (BEP047) | — | |
+| Structured tasks / events | D | D | - | HED for event annotation where supported |
+| Questionnaires / surveys | G | G | D ★ | DynamicTable in NWB |
+| EMG | G | D ★ | G | NWB generic TimeSeries |
+| Social interactions | G | G | G | Representation depends on the interaction measures |
+| Feeding / facial expressions / home-cage monitoring | G | G | G | Generic time series, events, or tabular representations |
+| Virtual reality (VR) | G | G | G | Experimental parameters, trajectories, and events |
+| Force plates | G | G | G | Multidimensional time series or tabular representations |
+
+Dedicated representations are generally preferable when available and appropriate. However, generic representations may be sufficient when they preserve the original data and provide adequate metadata for interpretation and reuse. The absence of dedicated support does not necessarily indicate that a data type cannot be accommodated within a standard. Similarly, the ability to store a raw file does not imply standardized semantic support for its contents.
+
+*Draft; classifications and recommendations to be reviewed by the NWB, BIDS, and Psych-DS teams [TODO-C17].*
+
 ## Fig. 6 — Bridges and future directions
 
 *Not yet drawn (spec only).*
