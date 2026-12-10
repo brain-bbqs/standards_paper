@@ -54,8 +54,8 @@ Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below
   Determines the numbers in Section 4 (claim C25) and Fig. 3.
 - [ ] **D11 — Study and project organization: within layer 3 or a layer of its own?**
   *(OR, YOH, core)*.
-  Section 2 now says, within dataset organization standards (layer 3), that BIDS also organizes derivatives and, since v1.10.1, a whole study (study dataset).
-  The alternative, raised in the review of PR #20, is a separate "study/project organization" layer (BIDS study datasets, EMBER projects, DANDI schema), which would also let the paper name the lack of standards for organizing data across datasets and archives; it would change Fig. 1, Tables 1–3, the knowledge graph, and Fig. 5 (D8).
+  Section 2 now says, within dataset organization standards (layer 3), that one BIDS dataset can hold several experiments of a study, that since v1.10.1 a BIDS study dataset keeps it together with its source and derived data, and that experiments kept as separate datasets, in different standards or archives, are not covered.
+  The alternative, raised in the reviews of PRs #20 and #24, is a separate "study/project organization" layer for that cross-dataset level (EMBER projects, DANDI schema, BIDS study datasets), which would also let the paper name the lack of standards for organizing data across datasets and archives; it would change Fig. 1, Tables 1–3, the knowledge graph, and Fig. 5 (D8).
 
 ## 2. Actions (open)
 
