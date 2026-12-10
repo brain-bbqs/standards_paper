@@ -1,12 +1,11 @@
 # Figures
 
-One folder per display item, named by its number in the paper. Each folder holds the exported figure
-(PDF for submission, PNG for preview, SVG where available) and a README with its status and source.
-Legends are kept in one place, `draft/12_figures_tables.md`, so they can be checked against Scientific
-Data's limit of 350 words for all legends together.
+One folder per display item, named by its number in the paper.
+Each folder holds the exported figure (PDF for submission, PNG for preview, SVG where available) and a README with its status and source.
+Legends are kept in one place, `draft/12_figures_tables.md`, so they can be checked against Scientific Data's limit of 350 words for all legends together.
 
-Generated figures are rebuilt with `make figures` from the paper root (see `../Makefile`). Figures to
-be drawn or redrawn by hand should be saved here together with their editable source file.
+Generated figures are rebuilt with `make figures` from the paper root (see `../Makefile`).
+Figures to be drawn or redrawn by hand should be saved here together with their editable source file.
 
 | Item | Folder | Content | Section | Status |
 |---|---|---|---|---|
@@ -19,14 +18,12 @@ be drawn or redrawn by hand should be saved here together with their editable so
 
 ## Alternate figures
 
-[`alternates/`](alternates/) holds figures that are rendered for the authors to review and choose
-from, but are not used in the paper. They are not numbered, have no legend in
-`draft/12_figures_tables.md`, and are not cited in the draft. If one is adopted, move it to a
-numbered folder above.
+[`alternates/`](alternates/) holds figures that are rendered for the authors to review and choose from, but are not used in the paper.
+They are not numbered, have no legend in `draft/12_figures_tables.md`, and are not cited in the draft.
+If one is adopted, move it to a numbered folder above.
 
 | Folder | Content | Related to | Build |
 |---|---|---|---|
 | [`alternates/kg_lenient_community_rule/`](alternates/kg_lenient_community_rule/) | Fig. 3 with the lenient community rule (any shared community = within community) | Fig. 3 | `make alt-kg-lenient` |
 
-If figures are renumbered, rename the folder and the files in it, and update this table, the
-Makefile, `draft/12_figures_tables.md`, and `plan/TODO.md` (`make check` reports broken paths).
+If figures are renumbered, rename the folder and the files in it, and update this table, the Makefile, `draft/12_figures_tables.md`, and `plan/TODO.md` (`make check` reports broken paths).

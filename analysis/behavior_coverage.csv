@@ -4,11 +4,11 @@ social interactions,none,none,none,Social Interactions data,TODO in guideline
 exploratory behavior,none,none,none,(no entry),not listed in guideline
 feeding and drinking,none,none,none,Feeding and Drinking behavior,TODO in guideline
 posture and balance,none,none,none,Posture and Balance data,TODO in guideline
-vocalizations and speech,supported,none,none,Vocalizations and Speech data,NWB TimeSeries + TimeIntervals; BIDS/Psych-DS TODO
+vocalizations and speech,supported,in_progress,none,Vocalizations and Speech data,NWB TimeSeries + TimeIntervals; BIDS raw audio in BEP047 (annotations TODO); Psych-DS TODO
 emotional and stress responses,none,none,none,Emotional and Stress Responses,TODO in guideline
 cognitive and memory tasks,supported,supported,none,Experiments involving structured behavioral tasks,mapped to structured tasks; Psych-DS TODO in guideline although Psych-DS lists behavioral task data as supported (check)
 gait analysis,none,none,none,Gait Analysis data,TODO in guideline
-eye movements,supported,in_progress,none,Eye Movements data / Eye Tracking,NWB EyeTracking; BIDS BEP020
+eye movements,supported,supported,none,Eye Movements data / Eye Tracking,NWB EyeTracking; BIDS eye-tracking physio recordings and physio events (BEP020; BIDS 1.11)
 facial expressions,none,none,none,Facial Expressions data,TODO in guideline
 reproductive behaviors,none,none,none,Reproductive Behaviors,TODO in guideline
 physical activity levels,none,none,none,Physical Activity Levels,TODO in guideline

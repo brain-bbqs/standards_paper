@@ -1,20 +1,17 @@
 # Paper TODO
 
-*Last updated 2026-10-09. Draft: `draft/` (Sections 1–10, statements, Methods, figure registry,
-references; main text ≈ 7,700 words incl. tables, abstract 169/170 words). Figures: `figures/`.
+*Last updated 2026-12-07.
+Draft: `draft/` (Sections 1–10, statements, Methods, figure registry, references; main text ≈ 7,700 words incl. tables, abstract 169/170 words).
+Figures: `figures/`.
 Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below).*
 
 ## How to use this list
 
 - Tick `[x]` when done and move the item to **6. Resolved** with a one-line note and date.
-- **Owner** says who has to act: **OR** (Oliver Rübel), **YOH** (Yaroslav Halchenko), **core** (core
-  writing team), **authors** (all co-authors), **WG** (BBQS Data Standards Working Group), **BBQS**
-  (BARD.CC / DCAIC / program staff), **teams** (NWB, BIDS, Psych-DS, HED, EMBER, DANDI maintainers),
-  **Claude** (can be done by Claude on request, e.g., literature or web checks, text edits, scripts).
-- In the draft, `[TODO-Cn]` marks a claim listed in section 4, and `[REF: …]` a citation still to be
-  inserted (see `draft/13_references.md`).
-- Run `make check` after editing. It reports claim markers without an entry, entries without a marker,
-  and file paths in this list that no longer exist.
+- **Owner** says who has to act: **OR** (Oliver Rübel), **YOH** (Yaroslav Halchenko), **core** (core writing team), **authors** (all co-authors), **WG** (BBQS Data Standards Working Group), **BBQS** (BARD.CC / DCAIC / program staff), **teams** (NWB, BIDS, Psych-DS, HED, EMBER, DANDI maintainers), **Claude** (can be done by Claude on request, e.g., literature or web checks, text edits, scripts).
+- In the draft, `[TODO-Cn]` marks a claim listed in section 4, and `[REF: …]` a citation still to be inserted (see `draft/13_references.md`).
+- Run `make check` after editing.
+  It reports claim markers without an entry, entries without a marker, and file paths in this list that no longer exist.
 
 ## Summary
 
@@ -30,67 +27,54 @@ Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below
 
 ## 1. Decisions (open)
 
-- [ ] **D2 — Length and tables** No word limit at Scientific Data, so
-      no cuts are required. Tighten for readability; Tables 2 and 3 already sit in the text as formal
-      tables.
-- [ ] **D4 — How prescriptive are the recommendations?** *(OR, WG, BBQS)*. Section 7 gives R1–R11
-      "derived from the BBQS guideline". Confirm the framing (community guidance vs. program
-      requirements) with the WG and program staff.
-- [ ] **D5 — Ontology layer wording** *(core)*. One layer with the ontology/terminology distinction
-      explained (Section 2, video analogy: fixed category list vs. category hierarchy). Confirm wording
-      (claim C4).
-- [ ] **D8 — Six layers vs. the literature**. Remaining sub-decisions
-      (the layer-3 name is resolved, see section 6):
-      - [ ] The introduction now says we "use [FAIRsharing and RRID] as the basis for the map". Keep that
-            claim only if Section 2 makes the link explicit (see the next item).
-      - [ ] Add a short "relation to existing classifications" paragraph to Section 2. The usual
-            life-science distinction is reporting guidelines / models and formats / terminologies, plus
-            repositories and policies [REF: Sansone 2012; Sansone 2019]; FAIRsharing record types match it
-            (our harvest: 314 model/format, 257 terminology, 62 reporting guideline, 14 identifier
-            schema). Our contribution is splitting FAIRsharing's single "model and format" type into
-            dataset organization, file organization, formats, and schema languages.
-      - [ ] Cover what the map leaves out (reporting guidelines / minimum information such as COBIDAS,
-            ARRIVE, CDEs; persistent identifiers; access protocols / APIs; provenance; policies and
-            licences) in one paragraph and a note under Table 1, not as more layers. State that
-            modelling standards (NeuroML, SONATA, PyNN) are out of scope.
-      - [ ] Stack geometry for Fig. 5, now the only stack diagram (Figs. 1 and 2 have none): keep six stacked
-            layers, or draw a four-level structural stack (archives, dataset organization, file
-            organization, formats) with ontologies/terminologies and schema languages as cross-cutting
-            columns. The design draft (F10, v3) uses the four-level structural stack, with ontologies (4) and
-            schema languages (6) as side panels next to the file and dataset organization rows.
-- [ ] **D9 — Journal logistics** *(OR)*. Scientific Data APC and who pays (plan Q6); whether to send a
-      pre-submission enquiry (planned ~Nov 17) or submit directly.
-- [ ] **D10 — Community rule for bridges** *(OR, core)*. Adopt the proposal in
-      `knowledge_graph/TODO.md` 1.2: a technology's *home* community is where it originated and is
-      governed; other tags mean "communities served" and are reported separately. Determines the
-      numbers in Section 4 (claim C25) and Fig. 3.
+- [ ] **D2 — Length and tables** No word limit at Scientific Data, so no cuts are required.
+  Tighten for readability; Tables 2 and 3 already sit in the text as formal tables.
+- [ ] **D4 — How prescriptive are the recommendations?**
+  *(OR, WG, BBQS)*.
+  Section 7 gives R1–R11 "derived from the BBQS guideline".
+  Confirm the framing (community guidance vs. program requirements) with the WG and program staff.
+- [ ] **D5 — Ontology layer wording** *(core)*.
+  One layer with the ontology/terminology distinction explained (Section 2, video analogy: fixed category list vs. category hierarchy).
+  Confirm wording (claim C4).
+- [ ] **D8 — Six layers vs. the literature**.
+  Remaining sub-decisions (the layer-3 name is resolved, see section 6):
+  - [ ] The introduction now says we "use [FAIRsharing and RRID] as the basis for the map".
+    Keep that claim only if Section 2 makes the link explicit (see the next item).
+  - [ ] Add a short "relation to existing classifications" paragraph to Section 2.
+    The usual life-science distinction is reporting guidelines / models and formats / terminologies, plus repositories and policies [REF: Sansone 2012; Sansone 2019]; FAIRsharing record types match it (our harvest: 314 model/format, 257 terminology, 62 reporting guideline, 14 identifier schema).
+    Our contribution is splitting FAIRsharing's single "model and format" type into dataset organization, file organization, formats, and schema languages.
+  - [ ] Cover what the map leaves out (reporting guidelines / minimum information such as COBIDAS, ARRIVE, CDEs; persistent identifiers; access protocols / APIs; provenance; policies and licences) in one paragraph and a note under Table 1, not as more layers.
+    State that modelling standards (NeuroML, SONATA, PyNN) are out of scope.
+  - [ ] Stack geometry for Fig. 5, now the only stack diagram (Figs. 1 and 2 have none): keep six stacked layers, or draw a four-level structural stack (archives, dataset organization, file organization, formats) with ontologies/terminologies and schema languages as cross-cutting columns.
+    The design draft (F10, v3) uses the four-level structural stack, with ontologies (4) and schema languages (6) as side panels next to the file and dataset organization rows.
+- [ ] **D9 — Journal logistics** *(OR)*.
+  Scientific Data APC and who pays (plan Q6); whether to send a pre-submission enquiry (planned ~Nov 17) or submit directly.
+- [ ] **D10 — Community rule for bridges** *(OR, core)*.
+  Adopt the proposal in `knowledge_graph/TODO.md` 1.2: a technology's *home* community is where it originated and is governed; other tags mean "communities served" and are reported separately.
+  Determines the numbers in Section 4 (claim C25) and Fig. 3.
 
 ## 2. Actions (open)
 
 **People and authorship**
 - [ ] **A1** Author list and CRediT roles: to be decided (not necessarily all poster authors); close Nov 14 *(OR)*.
-      The draft says "we developed" the BBQS guideline (Sections 1, 7) and thanks WG members "who are not
-      authors" (Acknowledgements). Check this still fits once the author list is final *(OR)*.
+  The draft says "we developed" the BBQS guideline (Sections 1, 7) and thanks WG members "who are not authors" (Acknowledgements).
+  Check this still fits once the author list is final *(OR)*.
 - [ ] **A3** Assign section leads from the contributor list to review each section *(OR)*.
-- [ ] **S4** Competing-interest statements from all authors; several authors lead standards or archives
-      discussed in the paper *(authors)*.
+- [ ] **S4** Competing-interest statements from all authors; several authors lead standards or archives discussed in the paper *(authors)*.
 - [ ] **S5** Complete funding list for all authors (`draft/10_statements.md`) *(authors)*.
 - [ ] **A8** Move to Google Docs for the full author group once the core team has reviewed *(OR)*.
-- [ ] **A9** *(later)* Consider a BBQS FAIR Implementation Profile (Schultes 2020) as a supplement: one row per
-      FAIR principle with the BBQS technology choices from Sections 6–7; needs BBQS WG endorsement (D4) and EMBER
-      for archive-policy rows (access, metadata longevity, licence, provenance) *(OR, WG, EMBER)*.
+- [ ] **A9** *(later)* Consider a BBQS FAIR Implementation Profile (Schultes 2020) as a supplement: one row per FAIR principle with the BBQS technology choices from Sections 6–7; needs BBQS WG endorsement (D4) and EMBER for archive-policy rows (access, metadata longevity, licence, provenance) *(OR, WG, EMBER)*.
 
 **External input**
-- [ ] **A2** BBQS clearance to publish the **aggregate** inventory statistics (Section 5, Fig. 4), and
-      agreed wording for the source *(BBQS)*.
+- [ ] **A2** BBQS clearance to publish the **aggregate** inventory statistics (Section 5, Fig. 4), and agreed wording for the source *(BBQS)*.
 - [ ] **A4** NWB, BIDS, Psych-DS, HED, and EMBER teams check Section 6, Table 3, and R1–R11 *(teams)*.
-- [ ] **A5** Versioned release of the BBQS guideline (e.g., Zenodo) to cite; the guideline still has many
-      "TODO — how to store?" entries *(WG)*.
+- [ ] **A5** Versioned release of the BBQS guideline (e.g., Zenodo) to cite; the guideline still has many "TODO — how to store?" entries *(WG)*.
 - [ ] **S2** Contact for access to the BBQS project inventory (Data Availability statement) *(BBQS)*.
 
 **Release and licensing**
 - [ ] **A6** Zenodo DOI for code and data (`knowledge_graph/`, `analysis/`, `figures/`) *(OR; Claude can prepare)*.
-- [ ] **S1** Licence terms for redistributing RRID and FAIRsharing data (FAIRsharing CC BY-SA?) *(OR; Claude can check)*.
+- [ ] **S1** Licence terms for redistributing RRID and FAIRsharing data (FAIRsharing CC BY-SA?)
+  *(OR; Claude can check)*.
 - [ ] **S3** Licences for code (e.g., BSD-3 or MIT) and data (e.g., CC BY 4.0) *(OR)*.
 
 **References**
@@ -98,51 +82,36 @@ Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below
 - [ ] **S6** Convert references to Nature style with DOIs (BibTeX/Zotero) *(Claude)*.
 
 **Submission files**
-- [ ] **A10** Add a submission build (e.g., `make submission`) next to the review build (`make pdf`), which
-      already has line numbers *(Claude)*:
-      - Leave out working notes: `[TODO-Cn]` and `[REF: …]` markers, word-count targets, draft-status
-        lines, the display-items table in `draft/12_figures_tables.md`, and the table of contents.
-      - References in Nature style, cited by number in the text (after S6); leave out the working list in
-        `draft/13_references.md`.
-      - Suppl. Table S1 (RDA indicators): Scientific Data discourages supplementary files unless they add
-        ~10 pages or more, so keep it in the manuscript as a regular table (or decide otherwise).
-      - Initial submission: PDF is accepted. Revision: `.docx` or one self-contained `.tex` with the
-        references written into it (no separate `.bib`/`.bbl` files or style files).
-      - Check the required headings for an Article (Data Availability, Code Availability, Author
-        Contributions, Competing Interests) and the figure-legend limit (F6).
+- [ ] **A10** Add a submission build (e.g., `make submission`) next to the review build (`make pdf`), which already has line numbers *(Claude)*:
+  - Leave out working notes: `[TODO-Cn]` and `[REF: …]` markers, word-count targets, draft-status lines, the display-items table in `draft/12_figures_tables.md`, and the table of contents.
+  - References in Nature style, cited by number in the text (after S6); leave out the working list in `draft/13_references.md`.
+  - Suppl. Table S1 (RDA indicators): Scientific Data discourages supplementary files unless they add ~10 pages or more, so keep it in the manuscript as a regular table (or decide otherwise).
+  - Initial submission: PDF is accepted.
+    Revision: `.docx` or one self-contained `.tex` with the references written into it (no separate `.bib`/`.bbl` files or style files).
+  - Check the required headings for an Article (Data Availability, Code Availability, Author Contributions, Competing Interests) and the figure-legend limit (F6).
 
 ## 3. Figures (open)
 
-Files: `figures/` (one folder per item, see `figures/README.md`). Legends: `draft/12_figures_tables.md`.
+Files: `figures/` (one folder per item, see `figures/README.md`).
+Legends: `draft/12_figures_tables.md`.
 Rebuild generated figures with `make figures`.
 
-- [ ] **F2** Design Fig. 1 as a single panel: a generic video-sharing app with callouts to the six
-      layers and neuroscience examples (`figures/fig1_ecosystem_map/README.md`; analogy from poster slide 6).
-      No real platform name, logo, or look in the artwork. Redraw from the poster: Fig. 6b
-      (`figures/fig6_bridges_future/`).
-      Use "file organization standards" and the outcome of D8 *(designer / figure lead)*.
-- [ ] **F3** Final artwork for Fig. 2 (FAIR staircase, `figures/fig2_fair_levels/`) and Fig. 5 (BBQS stack,
-      `figures/fig5_bbqs_stack/`); design drafts exist for both *(designer)*.
-- [ ] **F4** Review Fig. 4 (`figures/fig4_bbqs_data/fig4_bbqs_data.pdf`): keep the species panel? show
-      "exploratory behavior" (no guideline entry) as a gap? *(OR, core)*.
-- [ ] **F5** Polish Fig. 3 (`figures/fig3_knowledge_graph/`): label collisions, how to show shared
-      infrastructure edges, colour-blind palette; after D10 and edge verification *(Claude, then OR)*.
+- [ ] **F2** Design Fig. 1 as a single panel: a generic video-sharing app with callouts to the six layers and neuroscience examples (`figures/fig1_ecosystem_map/README.md`; analogy from poster slide 6).
+  No real platform name, logo, or look in the artwork.
+  Redraw from the poster: Fig. 6b (`figures/fig6_bridges_future/`).
+  Use "file organization standards" and the outcome of D8 *(designer / figure lead)*.
+- [ ] **F3** Final artwork for Fig. 2 (FAIR staircase, `figures/fig2_fair_levels/`) and Fig. 5 (BBQS stack, `figures/fig5_bbqs_stack/`); design drafts exist for both *(designer)*.
+- [ ] **F4** Review Fig. 4 (`figures/fig4_bbqs_data/fig4_bbqs_data.pdf`): keep the species panel? show "exploratory behavior" (no guideline entry) as a gap?
+  *(OR, core)*.
+- [ ] **F5** Polish Fig. 3 (`figures/fig3_knowledge_graph/`): label collisions, how to show shared infrastructure edges, colour-blind palette; after D10 and edge verification *(Claude, then OR)*.
 - [ ] **F6** Shorten legends to ≤350 words in total; sans-serif fonts, white backgrounds *(Claude)*.
-- [ ] **F7** Review the Fig. 2 design draft (`figures/fig2_fair_levels/fig2_fair_levels_design.pptx`): staircase only,
-      steps styled and numbered like Fig. 1, climbing arrow and summit flag; check the FAIR principles per step (definitions in
-      the speaker notes; the RDA mapping is only in Suppl. Table S1) *(OR)*.
-- [ ] **F9** Re-export the PNG previews of Fig. 1 and Fig. 2 from PowerPoint after the layer renumbering
-      (the .pptx files are updated; the PNGs still show the old numbers) *(OR)*.
-- [ ] **F10** Review the Fig. 5 design draft v2 (`bbqs-standards/content/guidelines/figures/bbqs-standards-stack.svg`): stack
-      geometry (D8), the data groups and paths (Table 3), and the status of each in-progress item (NWBEPs, BEPs,
-      Neuro Termsets, BIDS PR #2367, Psych-DS extensions; status as of the Oct 2026 forum). Check with the
-      BBQS WG and the NWB, BIDS, and Psych-DS teams (C17, C37); recheck status before submission *(OR, WG)*.
-      Table 3 follow-ups the figure raises: questionnaires in BIDS "partial" (phenotype/); a row or note for
-      multi-subject data (ndx-multisubjects, planned BEP). NWB box: OR suggested listing pupil tracking (review
-      of PR #8); the box names data groups ("behavior"), not core types such as EyeTracking and PupilTracking,
-      so decide on one level of detail.
-- [ ] **F8** Suppl. Table S1 (in `draft/12_figures_tables.md`): review the layer contributions
-      with a FAIR expert (C6); export as a spreadsheet for the supplement *(core, Claude)*.
+- [ ] **F7** Review the Fig. 2 design draft (`figures/fig2_fair_levels/fig2_fair_levels_design.pptx`): staircase only, steps styled and numbered like Fig. 1, climbing arrow and summit flag; check the FAIR principles per step (definitions in the speaker notes; the RDA mapping is only in Suppl. Table S1) *(OR)*.
+- [ ] **F9** Re-export the PNG previews of Fig. 1 and Fig. 2 from PowerPoint after the layer renumbering (the .pptx files are updated; the PNGs still show the old numbers) *(OR)*.
+- [ ] **F10** Review the Fig. 5 design draft v2 (`bbqs-standards/content/guidelines/figures/bbqs-standards-stack.svg`): stack geometry (D8), the data groups and paths (Table 3), and the status of each in-progress item (NWBEPs, BEPs, Neuro Termsets, BIDS PR #2367, Psych-DS extensions; status as of the Oct 2026 forum).
+  Check with the BBQS WG and the NWB, BIDS, and Psych-DS teams (C17, C37); recheck status before submission *(OR, WG)*.
+  Table 3 follow-ups the figure raises: questionnaires in BIDS "partial" (phenotype/); a row or note for multi-subject data (ndx-multisubjects, planned BEP).
+  NWB box: OR suggested listing pupil tracking (review of PR #8); the box names data groups ("behavior"), not core types such as EyeTracking and PupilTracking, so decide on one level of detail.
+- [ ] **F8** Suppl. Table S1 (in `draft/12_figures_tables.md`): review the layer contributions with a FAIR expert (C6); export as a spreadsheet for the supplement *(core, Claude)*.
 
 ## 4. Claims that need support
 
@@ -171,7 +140,7 @@ Rebuild generated figures with `make figures`.
 | C21 | 7 | Large and continuous recordings (split raw/processed; multi-day data) | Guideline section is unfinished; needs WG content | WG |
 | C22 | 7 | Early standardization is cheaper than conversion at the end | Citation or soften | Claude |
 | C23 | 8, Methods | Behavior × guideline coverage (`analysis/behavior_coverage.csv`) | Check coding against the guideline; "cognitive tasks" Psych-DS entry is TODO in the guideline although Psych-DS lists task data; truncated "reproductive b" entry may be a 4th award | Claude; WG |
-| C24 | 8 | Technologies without guidance (force plates, VR, home cage, coding software, thermal, smart devices) | EMG (BEP042) and eye tracking (BEP020) are in BIDS since v1.11.0 (2026-02-04). The matching guideline update (also BEP044, BEP047) is proposed in bbqs-standards from branch con/bids-1.11-beps of yarikoptic/bbqs-standards; it supersedes YOH's edits to the older Google Doc (PR #8 review). Once the WG merges it: update the `bbqs-standards` submodule and the guideline version in Methods (2026-10-09), recode `analysis/behavior_coverage.csv` (BIDS for eye movements and vocalizations) and Fig. 4c, and check Table 3 (NWB cell for EMG; wearable sensors and audio have "✓ (TimeSeries)") | YOH; WG; Claude |
+| C24 | 8 | Technologies without guidance (force plates, VR, home cage, coding software, thermal, smart devices); most such data could be stored with generic NWB or BIDS mechanisms but lack dedicated types, metadata, and a defined place; data from several interacting animals need more | Support or soften the generic-mechanisms claim (Section 8), and decide with the WG whether the guideline should say how to use these mechanisms. Table 3 vs guideline: NWB cell for EMG is "—" while wearable sensors and audio have "✓ (TimeSeries)"; Psych-DS cell for eye tracking is "tabular only" while the guideline has TODO. Pending in the guideline: Figure 2 legend key and caption "No dedicated standard yet" (follow-up to brain-bbqs/bbqs-standards PR #10), then update the submodule here. Guideline sync so far: see Resolved 2026-12-07 | WG; OR; YOH |
 | C25 | 4, 8, Methods | Knowledge-graph results, counted per connection (pair of technologies; decided 2026-10-09): 72 technologies, 122 relationships forming 110 connections; 88/110 connect layers; 52/110 involve shared infrastructure; 26 of 58 domain-specific connections cross communities, 23 of them through BIDS, NWB, HED, or EMBER (BIDS alone in 14). Two of the 26 are generic RRID "related to" links (BossDB–EMBER, DANDI–EMBER) whose meaning is unconfirmed | Resolve `knowledge_graph/TODO.md` 1.1–1.3 and D10, then update the numbers (`knowledge_graph/output/stats.md`) | core; Claude for re-run |
 | C26 | 4 | Many documented relationships are not recorded in registries | Do not state a number until the FAIRsharing relations are complete (`knowledge_graph/TODO.md` 1.1); some "missing" relations may only be missing from the REST API. Decide whether we submit the missing relationships to FAIRsharing/RRID ourselves (and say so in the paper) or leave it to the technology teams | OR (FAIRsharing contact) |
 | C27 | 8 | LinkML as a bridge; Psych-DS is defined in LinkML; NWB schema being expressed in LinkML; exploratory LinkML work for BIDS | Cite LinkML; cite the NWB-in-LinkML effort(s) and the BIDS LinkML exploration (OR to name which projects to cite and how to describe their status) | OR, Claude |
@@ -188,15 +157,15 @@ Rebuild generated figures with `make figures`.
 
 ## 5. Knowledge graph (summary of `knowledge_graph/TODO.md`)
 
-These carry the Section 4 results and Fig. 3, so they block submission. Details and the full checklist
-are in `knowledge_graph/TODO.md`, section 0.
+These carry the Section 4 results and Fig. 3, so they block submission.
+Details and the full checklist are in `knowledge_graph/TODO.md`, section 0.
 
-- [ ] **1.1 FAIRsharing relations.** The REST API omits relations shown on fairsharing.org. Contact
-      FAIRsharing and/or transcribe the relations of the 46 seed records by hand *(OR)*.
+- [ ] **1.1 FAIRsharing relations.**
+  The REST API omits relations shown on fairsharing.org.
+  Contact FAIRsharing and/or transcribe the relations of the 46 seed records by hand *(OR)*.
 - [ ] **1.2 Community rule** = decision D10 above *(OR, core)*.
 - [ ] **1.3 Expert verification** of all curated edges and node layers/communities *(domain reviewers)*.
-- [ ] **2.1–2.5 Data gaps:** RRIDs by hand (`knowledge_graph/RRID_LOOKUP.md`) or via SciCrunch API
-      permission; 25 seeds without FAIRsharing record; candidate seeds to add or drop *(OR / Claude)*.
+- [ ] **2.1–2.5 Data gaps:** RRIDs by hand (`knowledge_graph/RRID_LOOKUP.md`) or via SciCrunch API permission; 25 seeds without FAIRsharing record; candidate seeds to add or drop *(OR / Claude)*.
 
 ---
 
@@ -204,6 +173,7 @@ are in `knowledge_graph/TODO.md`, section 0.
 
 | Date | Item | Resolution |
 |---|---|---|
+| 2026-12-07 | C24 guideline sync | Guideline updated in brain-bbqs/bbqs-standards PRs #9 (EMG and eye tracking in BIDS since v1.11.0; BEP032, BEP044, BEP047 status) and #10 (grey box "No dedicated standard yet"); `bbqs-standards` submodule updated to that version (2026-12-07, commit b8b4c76), which Methods cites; coverage recoded (eye movements: BIDS supported; vocalizations: BIDS in progress, BEP047) and Fig. 4c redrawn; Fig. 5 legend, Table 3, Section 7, and Section 8 follow the new label; Table 3 intracellular ephys in BIDS: ext. (BEP032), as in the guideline |
 | 2026-12-02 | F10 Table 3 follow-up | BIDS for raw behavioral video and for audio: "ext. (BEP047)" (PR #8) |
 | 2026-10-09 | Pivot | Map of the ecosystem first, then recommendations for BBQS (`plan/paper_plan.md` §1) |
 | 2026-10-09 | D1 Journal | Scientific Data, article type "Article". No word limit; Methods unlimited; abstract ≤170 words; ≤8 figures, ≤10 tables; legends ≤350 words in total; title ≤110 characters without colons, parentheses, or uncommon acronyms; required statements (Data/Code Availability, contributions, competing interests, funding, ethics) in `draft/10_statements.md`; Nature reference style with DOIs; data/code sharing required where relevant to results |
@@ -228,9 +198,7 @@ are in `knowledge_graph/TODO.md`, section 0.
 
 ## Notes for reviewers
 
-- Part I (Sections 1–4) maps the ecosystem; Part II (Sections 5–8) applies it to BBQS; Section 9 is the
-  outlook and Section 10 the conclusion. See `plan/paper_plan.md` for decisions and the timeline.
-- The BRAIN KB roundtable materials in `../brain_knowledge_base/` are marked "not for further
-  distribution" and are used only as background; nothing from them is quoted or cited.
-- BBQS inventory: only aggregate counts are in the repository (`analysis/output/bbqs_aggregates.json`);
-  the workbook stays outside it.
+- Part I (Sections 1–4) maps the ecosystem; Part II (Sections 5–8) applies it to BBQS; Section 9 is the outlook and Section 10 the conclusion.
+  See `plan/paper_plan.md` for decisions and the timeline.
+- The BRAIN KB roundtable materials in `../brain_knowledge_base/` are marked "not for further distribution" and are used only as background; nothing from them is quoted or cited.
+- BBQS inventory: only aggregate counts are in the repository (`analysis/output/bbqs_aggregates.json`); the workbook stays outside it.

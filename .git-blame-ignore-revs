@@ -1,0 +1,6 @@
+# Reformatting commits that `git blame` should skip:
+#   git config blame.ignoreRevsFile .git-blame-ignore-revs
+# (GitHub skips them in its blame view without configuration.)
+
+# Reformat: one sentence per line in all Markdown files
+bf7657de54621163436228118e4ae98e5269b6e1
