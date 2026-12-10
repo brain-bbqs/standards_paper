@@ -2,13 +2,10 @@
 
 > [!WARNING]
 >
-> **This paper is in active development.** The draft, figures, and knowledge graph are
-> work in progress and change frequently. Content has not yet been reviewed or approved by
-> all authors, claims and relationships are still being verified, and nothing here should be
-> cited or treated as the authors' final position.
+> **This paper is in active development.** The draft, figures, and knowledge graph are work in progress and change frequently.
+> Content has not yet been reviewed or approved by all authors, claims and relationships are still being verified, and nothing here should be cited or treated as the authors' final position.
 
-Working repository for the paper *"Navigating neuroscience data standards for multimodal brain behavior
-quantification and synchronization"* (target: Scientific Data, Article).
+Working repository for the paper *"Navigating neuroscience data standards for multimodal brain behavior quantification and synchronization"* (target: Scientific Data, Article).
 
 | Path | Content |
 |---|---|
@@ -34,28 +31,21 @@ Install pre-commit (for example, `uv tool install pre-commit` or `pip install pr
 
 [![Review PDF](https://github.com/brain-bbqs/standards_paper/actions/workflows/review-pdf.yml/badge.svg?branch=main)](https://github.com/brain-bbqs/standards_paper/actions/workflows/review-pdf.yml?query=branch%3Amain)
 
-**Latest PDF of `main`:** open the [Review PDF runs on `main`](https://github.com/brain-bbqs/standards_paper/actions/workflows/review-pdf.yml?query=branch%3Amain),
-click the top run, and download `paper.pdf` under **Artifacts** (sign in to GitHub to download).
+**Latest PDF of `main`:** open the [Review PDF runs on `main`](https://github.com/brain-bbqs/standards_paper/actions/workflows/review-pdf.yml?query=branch%3Amain), click the top run, and download `paper.pdf` under **Artifacts** (sign in to GitHub to download).
 
-The full draft is rendered as one PDF for review by the **Review PDF** GitHub workflow
-(`.github/workflows/review-pdf.yml`) on every pull request and push to `main` that touches the draft or
-figures. On a pull request, a comment from the workflow links to the latest PDF (updated on each push).
+The full draft is rendered as one PDF for review by the **Review PDF** GitHub workflow (`.github/workflows/review-pdf.yml`) on every pull request and push to `main` that touches the draft or figures.
+On a pull request, a comment from the workflow links to the latest PDF (updated on each push).
 Downloads expire after 90 days; to rebuild, use **Run workflow** on the runs page (write access needed).
-The PDF has continuous line numbers, so please refer to page and line numbers in comments. The run
-also has `paper.tex`, the single LaTeX file the PDF is built from.
+The PDF has continuous line numbers, so please refer to page and line numbers in comments.
+The run also has `paper.tex`, the single LaTeX file the PDF is built from.
 
-To build it locally, run `make pdf` (needs pandoc, XeLaTeX, `rsvg-convert` (librsvg), and Python with pypdf; Fig. 5
-comes from the `bbqs-standards` submodule, so clone with `git clone --recurse-submodules` or run
-`git submodule update --init` first). The PDF uses LaTeX's standard font (Latin
-Modern); symbols it lacks (✓, ●, ○, →, ≤) are mapped to LaTeX symbols in `tools/pdf/header.tex`, and the
-build fails if the draft uses another character the font does not have.
+To build it locally, run `make pdf` (needs pandoc, XeLaTeX, `rsvg-convert` (librsvg), and Python with pypdf; Fig. 5 comes from the `bbqs-standards` submodule, so clone with `git clone --recurse-submodules` or run `git submodule update --init` first).
+The PDF uses LaTeX's standard font (Latin Modern); symbols it lacks (✓, ●, ○, →, ≤) are mapped to LaTeX symbols in `tools/pdf/header.tex`, and the build fails if the draft uses another character the font does not have.
 
-Source materials (poster, BBQS inventory, BRAIN KB documents) are not part of this repository and are
-maintained in the BBQS google drive. The BBQS guideline is maintained in
-[brain-bbqs/bbqs-standards](https://github.com/brain-bbqs/bbqs-standards) (the `bbqs-standards`
-submodule). Online resources:
+Source materials (poster, BBQS inventory, BRAIN KB documents) are not part of this repository and are maintained in the BBQS google drive.
+The BBQS guideline is maintained in [brain-bbqs/bbqs-standards](https://github.com/brain-bbqs/bbqs-standards) (the `bbqs-standards` submodule).
+Online resources:
 
 - BBQS Working groups: https://brain-bbqs.org/working-groups
-- BBQS Standards Guide: https://github.com/brain-bbqs/bbqs-standards/blob/main/content/guidelines/index.md
-  (it replaces the earlier Google Doc, which is no longer maintained)
+- BBQS Standards Guide: https://github.com/brain-bbqs/bbqs-standards/blob/main/content/guidelines/index.md (it replaces the earlier Google Doc, which is no longer maintained)
 - BBQS standards poster (SfN 2025): https://zenodo.org/records/18333008

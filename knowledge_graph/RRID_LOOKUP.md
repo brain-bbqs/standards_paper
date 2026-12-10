@@ -1,10 +1,10 @@
 # RRID lookup checklist (seeds without an RRID)
 
-*Generated 2026-10-09. SciCrunch API search returned 403 for our key (no registry-search permission),
-so these are looked up by hand on the public RRID portal (no login needed).*
+*Generated 2026-10-09.
+SciCrunch API search returned 403 for our key (no registry-search permission), so these are looked up by hand on the public RRID portal (no login needed).*
 
-For each seed: open the search link(s), and if a record clearly describes the same resource, add its
-`SCR_xxxxxx` to `seeds.yaml` (`rrid:`); otherwise tick it as **none**. Then run `ecokg rrid-check`.
+For each seed: open the search link(s), and if a record clearly describes the same resource, add its `SCR_xxxxxx` to `seeds.yaml` (`rrid:`); otherwise tick it as **none**.
+Then run `ecokg rrid-check`.
 Generic formats (JSON, YAML, TIFF, …) will often have no RRID; that is fine.
 
 | Done | Seed | Layer | Search | RRID found |

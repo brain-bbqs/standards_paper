@@ -31,7 +31,7 @@
 
 ### Authorship
 
-* Need to decide on authorship 
+* Need to decide on authorship
    - BBQS Standard Working Group members?
    - A subset of BBQS folks?
    - Full list of authors from the poster?
@@ -41,24 +41,22 @@
 ## 2. Steps to finish
 
 ### Phase 1 — Core-team review (Oct 13 – Nov 14, 2026)
-1. Complete the knowledge-graph inputs: FAIRsharing relations (KG 1.1), RRID gaps (KG 2.x). Re-run
-   `make figures` and update Section 4 numbers (C25, C26).
+1. Complete the knowledge-graph inputs: FAIRsharing relations (KG 1.1), RRID gaps (KG 2.x).
+   Re-run `make figures` and update Section 4 numbers (C25, C26).
 2. Core team reads the full draft and comments section by section; OR assigns section leads (A3).
-3. Settle the open framing decisions: D4 (how prescriptive), D5 (ontology wording), D8 (relation to
-   existing classifications, what the map leaves out, stack geometry), D10 (community rule).
-4. General check of all claims (`TODO.md` §4, C1–C37). For each claim, verify it against a source,
-   add the citation, or soften or remove it. Claude does a first pass (literature and web checks,
-   proposed citations and wording) and records the result in each row; claims that need expert input
-   (e.g., C27 LinkML efforts, C37 ongoing NWB/BIDS work, Table 3 entries) go to OR or the teams.
+3. Settle the open framing decisions: D4 (how prescriptive), D5 (ontology wording), D8 (relation to existing classifications, what the map leaves out, stack geometry), D10 (community rule).
+4. General check of all claims (`TODO.md` §4, C1–C37).
+   For each claim, verify it against a source, add the citation, or soften or remove it.
+   Claude does a first pass (literature and web checks, proposed citations and wording) and records the result in each row; claims that need expert input (e.g., C27 LinkML efforts, C37 ongoing NWB/BIDS work, Table 3 entries) go to OR or the teams.
 5. Resolve references marked ? or — in `draft/13_references.md` (A7).
 6. Request BBQS clearance for the aggregate statistics (A2) and a versioned guideline release (A5).
-7. Close the author list (A1, Nov 14). Brief the figure designer (F2, F3).
+7. Close the author list (A1, Nov 14).
+   Brief the figure designer (F2, F3).
 
 ### Phase 2 — Journal and author review (Nov 17 – Dec 19, 2026)
 1. Decide on a pre-submission enquiry and the fee source (D9).
 2. Move to Google Docs and open author review round 1 (optional)(A8).
-3. Standards teams check Section 6, Table 3, and R1–R11 (A4); domain experts verify knowledge-graph
-   edges and node assignments (KG 1.3).
+3. Standards teams check Section 6, Table 3, and R1–R11 (A4); domain experts verify knowledge-graph edges and node assignments (KG 1.3).
 4. Designed figures in first versions (F2, F3); review Fig. 4 (F4).
 
 ### Phase 3 — Revision (Jan 5 – Feb 6, 2027)
@@ -69,8 +67,7 @@
 
 ### Phase 4 — Sign-off and submission (Feb 8 – Mar 1, 2027)
 1. Author review round 2 and sign-off.
-2. Statements: competing interests (S4), funding (S5), contributions; all claims in `TODO.md` §4
-   resolved (`make check` shows no open claims).
+2. Statements: competing interests (S4), funding (S5), contributions; all claims in `TODO.md` §4 resolved (`make check` shows no open claims).
 3. References in Nature style with DOIs (S6); format, supplementary material, cover letter.
 4. Submit to Scientific Data and post to bioRxiv.
 
@@ -78,7 +75,6 @@
 
 ## 3. Open questions not tracked elsewhere
 
-- **Leads.** Who leads the knowledge graph and the BBQS case study after the core-team review (domain
-  verification, final numbers, responses to reviewers)?
-- **Large source files.** The poster `.pptx`, BBQS workbook, and BRAIN KB materials stay outside the
-  repository (in the parent folder). Confirm this before the repository is shared or made public.
+- **Leads.** Who leads the knowledge graph and the BBQS case study after the core-team review (domain verification, final numbers, responses to reviewers)?
+- **Large source files.** The poster `.pptx`, BBQS workbook, and BRAIN KB materials stay outside the repository (in the parent folder).
+  Confirm this before the repository is shared or made public.
