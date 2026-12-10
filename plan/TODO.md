@@ -1,6 +1,6 @@
 # Paper TODO
 
-*Last updated 2026-12-07.
+*Last updated 2026-12-10.
 Draft: `draft/` (Sections 1–10, statements, Methods, figure registry, references; main text ≈ 7,700 words incl. tables, abstract 169/170 words).
 Figures: `figures/`.
 Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below).*
@@ -20,7 +20,7 @@ Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below
 | 1. Decisions | D2, D4, D5, D8, D9, D10 | D4, D8, D10 |
 | 2. Actions | A1–A8, S1–S6 | A1, A2, A4, A5, A6, S1–S5 |
 | 3. Figures | F2–F6 | all |
-| 4. Claims | C1–C38 (38) | all, before submission |
+| 4. Claims | C1–C42 (41) | all, before submission |
 | 5. Knowledge graph | see `knowledge_graph/TODO.md` | 1.1–1.3 (Fig. 3, Section 4 results) |
 
 ---
@@ -153,7 +153,11 @@ Rebuild generated figures with `make figures`.
 | C34 | 3 | Maturity of standards is better described by technology readiness scales | Citation, or remove | Claude |
 | C36 | 7 | R11: DANDI accepts NWB; OpenNeuro, NEMAR, and DABI accept BIDS | Check which standards each archive accepts (DABI: BIDS and NWB?); cite archive pages | Claude |
 | C38 | 3 | General FAIR assessments can test only whether data follow a community standard; whether data have the structure, units, timing, and metadata a standard requires can be checked only with that standard's validators | FAIR-expert check; optionally cite a discussion of domain-specific FAIR assessment (e.g., FAIR-IMPACT discipline-specific metrics) | core (FAIR expert); Claude |
-| C37 | 8 | Gaps are being addressed: events/annotations, links to external vocabularies, multi-subject data, via NWB proposals/extensions and BIDS BEPs | OR to pick 2–4 representative examples to cite (e.g., NWBEP001 / PyNWB 4.0 core events; relevant behavior/multi-subject BEPs; NWB multi-subject work) | OR |
+| C37 | 8, use cases | Gaps are being addressed: events/annotations, links to external vocabularies, multi-subject data, via NWB proposals/extensions and BIDS BEPs | OR to pick 2–4 representative examples to cite (e.g., NWBEP001 / PyNWB 4.0 core events; relevant behavior/multi-subject BEPs; NWB multi-subject work) | OR |
+| C39 | use cases | MouseDyad-10M: 55 sessions of about 20 min, male and female pair, 5 hardware-synchronized cameras, 150 fps, 15-node skeleton, about 9.9 M frames per camera, 19.8 M 3D poses. SLAP-2M: 74 sessions, 1 to 4 mice, 8 cameras, graded enrichment. EMBER 000643 and 000642, embargoed | MouseDyad-10M numbers are from its Hugging Face dataset card; the SLAP-2M session and camera counts are from the EMBER conversion notes (brain-bbqs/data-ingest-task-force, Talmo lab converter), not from the card or the preprint text. Check all against the preprint and with the lab; add the EMBER DOIs and drop "under embargo" when the datasets are published | CB (Cody Baker); Claude |
+| C40 | use cases | Pose (skeleton, labeled training frames, inference output with confidence) is carried by ndx-pose; each camera is one BEP047 video with a recording label and start time; frame index is simultaneous across cameras; neural streams would share the NWB timeline | The EMBER deposits currently keep the pose in native SLEAP files under `derivatives/`, with the NWB conversion planned: say so in the text, or convert first. Hardware triggering is stated for MouseDyad-10M but unconfirmed for SLAP-2M. Neither collection has neural data, so the neural-stream statement is general; decide whether the human use case or another dataset should carry it. Check the ndx-pose description with the NWB team | CB; teams (NWB) |
+| C41 | use cases | Interim handling of several subjects: the group (pair or cohort) is the BIDS subject and the individual animals are listed in a separate table; per-subject metadata have no group value; interactions and attribution of actions have no defined representation | Confirm the description of the EMBER deposits with the conversion team; confirm that NWB interval/event tables and BIDS events files have no defined subject reference (HED may cover part of this, ask the HED team); agree the four interim conventions with the WG and add them to the guideline | CB; WG; teams |
+| C42 | use cases | Human use case | Select the dataset (issue #18), invite its authors, and write the subsection with the same structure (what works, gaps, interim guidance) | CB, AK (Alireza Kazemi) |
 
 ## 5. Knowledge graph (summary of `knowledge_graph/TODO.md`)
 
