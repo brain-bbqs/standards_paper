@@ -1,6 +1,7 @@
 # Neuroscience data standards paper (BBQS)
 
 > [!WARNING]
+>
 > **This paper is in active development.** The draft, figures, and knowledge graph are
 > work in progress and change frequently. Content has not yet been reviewed or approved by
 > all authors, claims and relationships are still being verified, and nothing here should be
@@ -20,7 +21,14 @@ quantification and synchronization"* (target: Scientific Data, Article).
 | `knowledge_graph/` | Ecosystem knowledge graph package `ecokg` (README, `TODO.md`, tests); Fig. 3 |
 | `tools/check_todo.py` | Consistency check between `plan/TODO.md` and the draft |
 | `tools/pdf/` | pandoc settings for the review PDF |
+| `.pre-commit-config.yaml`, `AGENTS.md` | Formatting hooks (see below) and notes for AI agents (`CLAUDE.md` links to it) |
 | `Makefile` | `make figures` rebuilds generated figures; `make pdf` renders the draft as `build/paper.tex` and `build/paper.pdf`; `make check` checks the TODO list |
+
+## Formatting
+
+Markdown in this repository is written one sentence per line, so that a change to a sentence shows up as a change to one line in diffs and reviews.
+The [pre-commit](https://pre-commit.com) hooks in `.pre-commit-config.yaml` take care of most of it (with the `sentence-lines` hook), and also of trailing whitespace and common misspellings.
+Install pre-commit (for example, `uv tool install pre-commit` or `pip install pre-commit`), then run `pre-commit install` once in your clone; to check all files, run `pre-commit run --all-files`.
 
 ## Review PDF
 

@@ -40,24 +40,24 @@ Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below
       explained (Section 2, video analogy: fixed category list vs. category hierarchy). Confirm wording
       (claim C4).
 - [ ] **D8 — Six layers vs. the literature**. Remaining sub-decisions
-      (the layer-3 name is resolved, see section 6):
-      - [ ] The introduction now says we "use [FAIRsharing and RRID] as the basis for the map". Keep that
-            claim only if Section 2 makes the link explicit (see the next item).
-      - [ ] Add a short "relation to existing classifications" paragraph to Section 2. The usual
-            life-science distinction is reporting guidelines / models and formats / terminologies, plus
-            repositories and policies [REF: Sansone 2012; Sansone 2019]; FAIRsharing record types match it
-            (our harvest: 314 model/format, 257 terminology, 62 reporting guideline, 14 identifier
-            schema). Our contribution is splitting FAIRsharing's single "model and format" type into
-            dataset organization, file organization, formats, and schema languages.
-      - [ ] Cover what the map leaves out (reporting guidelines / minimum information such as COBIDAS,
-            ARRIVE, CDEs; persistent identifiers; access protocols / APIs; provenance; policies and
-            licences) in one paragraph and a note under Table 1, not as more layers. State that
-            modelling standards (NeuroML, SONATA, PyNN) are out of scope.
-      - [ ] Stack geometry for Fig. 5, now the only stack diagram (Figs. 1 and 2 have none): keep six stacked
-            layers, or draw a four-level structural stack (archives, dataset organization, file
-            organization, formats) with ontologies/terminologies and schema languages as cross-cutting
-            columns. The design draft (F10, v3) uses the four-level structural stack, with ontologies (4) and
-            schema languages (6) as side panels next to the file and dataset organization rows.
+  (the layer-3 name is resolved, see section 6):
+  - [ ] The introduction now says we "use [FAIRsharing and RRID] as the basis for the map". Keep that
+    claim only if Section 2 makes the link explicit (see the next item).
+  - [ ] Add a short "relation to existing classifications" paragraph to Section 2. The usual
+    life-science distinction is reporting guidelines / models and formats / terminologies, plus
+    repositories and policies [REF: Sansone 2012; Sansone 2019]; FAIRsharing record types match it
+    (our harvest: 314 model/format, 257 terminology, 62 reporting guideline, 14 identifier
+    schema). Our contribution is splitting FAIRsharing's single "model and format" type into
+    dataset organization, file organization, formats, and schema languages.
+  - [ ] Cover what the map leaves out (reporting guidelines / minimum information such as COBIDAS,
+    ARRIVE, CDEs; persistent identifiers; access protocols / APIs; provenance; policies and
+    licences) in one paragraph and a note under Table 1, not as more layers. State that
+    modelling standards (NeuroML, SONATA, PyNN) are out of scope.
+  - [ ] Stack geometry for Fig. 5, now the only stack diagram (Figs. 1 and 2 have none): keep six stacked
+    layers, or draw a four-level structural stack (archives, dataset organization, file
+    organization, formats) with ontologies/terminologies and schema languages as cross-cutting
+    columns. The design draft (F10, v3) uses the four-level structural stack, with ontologies (4) and
+    schema languages (6) as side panels next to the file and dataset organization rows.
 - [ ] **D9 — Journal logistics** *(OR)*. Scientific Data APC and who pays (plan Q6); whether to send a
       pre-submission enquiry (planned ~Nov 17) or submit directly.
 - [ ] **D10 — Community rule for bridges** *(OR, core)*. Adopt the proposal in
@@ -99,17 +99,17 @@ Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below
 
 **Submission files**
 - [ ] **A10** Add a submission build (e.g., `make submission`) next to the review build (`make pdf`), which
-      already has line numbers *(Claude)*:
-      - Leave out working notes: `[TODO-Cn]` and `[REF: …]` markers, word-count targets, draft-status
-        lines, the display-items table in `draft/12_figures_tables.md`, and the table of contents.
-      - References in Nature style, cited by number in the text (after S6); leave out the working list in
-        `draft/13_references.md`.
-      - Suppl. Table S1 (RDA indicators): Scientific Data discourages supplementary files unless they add
-        ~10 pages or more, so keep it in the manuscript as a regular table (or decide otherwise).
-      - Initial submission: PDF is accepted. Revision: `.docx` or one self-contained `.tex` with the
-        references written into it (no separate `.bib`/`.bbl` files or style files).
-      - Check the required headings for an Article (Data Availability, Code Availability, Author
-        Contributions, Competing Interests) and the figure-legend limit (F6).
+  already has line numbers *(Claude)*:
+  - Leave out working notes: `[TODO-Cn]` and `[REF: …]` markers, word-count targets, draft-status
+    lines, the display-items table in `draft/12_figures_tables.md`, and the table of contents.
+  - References in Nature style, cited by number in the text (after S6); leave out the working list in
+    `draft/13_references.md`.
+  - Suppl. Table S1 (RDA indicators): Scientific Data discourages supplementary files unless they add
+    ~10 pages or more, so keep it in the manuscript as a regular table (or decide otherwise).
+  - Initial submission: PDF is accepted. Revision: `.docx` or one self-contained `.tex` with the
+    references written into it (no separate `.bib`/`.bbl` files or style files).
+  - Check the required headings for an Article (Data Availability, Code Availability, Author
+    Contributions, Competing Interests) and the figure-legend limit (F6).
 
 ## 3. Figures (open)
 

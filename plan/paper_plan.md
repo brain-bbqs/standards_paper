@@ -34,7 +34,7 @@
 * Need to decide on authorship 
    - BBQS Standard Working Group members?
    - A subset of BBQS folks?
-   - Full ist of authors from the poster?
+   - Full list of authors from the poster?
 
 ---
 
