@@ -5,7 +5,7 @@
 ## Behaviors without a home
 
 The BBQS guideline lists, for each common recording technology and behavior type, how to store it in
-NWB, BIDS, and Psych-DS. Where no established representation exists, the guideline says so explicitly.
+NWB, BIDS, and Psych-DS. Where it has no recommendation yet, the guideline says so explicitly.
 Comparing these entries with the behaviors BBQS projects actually record
 (Section 5) shows a clear mismatch (Fig. 4c) [TODO-C23].
 
@@ -19,7 +19,14 @@ Comparing these entries with the behaviors BBQS projects actually record
   monitoring, behavioral coding software, thermal imaging, and smartphone or smart-device data** lack
   guidance [TODO-C24].
 
-In short, the standards support the *raw signals* of behavior well, including video, positions, time
+Most of these data could already be stored with the generic mechanisms of NWB or BIDS, such as time
+series, intervals, events, and tables. Without dedicated data types, metadata, or a defined place in the
+file or dataset, however, different projects can store the same data in different ways [TODO-C24]. Data
+from several interacting animals need more, because an NWB file or a BIDS subject folder describes one
+subject (below). Guidance on using the existing mechanisms consistently would be a first step toward
+extending the standards.
+
+Overall, the standards support the *raw signals* of behavior well, including video, positions, time
 series, and events, but not yet the *behavioral constructs* that BBQS projects study, which are
 inherently multi-animal, multi-modal, and defined by annotation. This reflects a general pattern.
 Standardization usually begins with raw signals, whose structure is largely determined by the
@@ -31,11 +38,11 @@ synergistic with data standards. Where a community converges on how an analysis 
 representation of its results follows more easily, and a standard representation in turn makes results
 from different tools easier to compare.
 
-Representing behavioral constructs needs three things that cut across the map. The first is a data
-structure for annotated behavior over time, with intervals and events that carry labels, confidence, and
-provenance and may involve several individuals. The second is a shared vocabulary for behavior labels,
-and the third is a set of conventions for linking these annotations to the underlying video, pose, and
-neural data.
+Representing behavioral constructs needs three things that cut across the map. The first is a dedicated
+data structure for annotated behavior over time, with intervals and events that carry labels,
+confidence, and provenance and may involve several individuals. The second is a shared vocabulary for
+behavior labels, and the third is a set of conventions for linking these annotations to the underlying
+video, pose, and neural data.
 
 Several of these gaps are recognized and are being actively addressed. Standards communities are
 extending their support for events and annotations, for links to external vocabularies, and for data

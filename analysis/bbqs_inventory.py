@@ -6,6 +6,8 @@ writes only aggregate, per-award counts:
     analysis/output/bbqs_aggregates.json               counts used in the paper text (Section 5)
     figures/fig4_bbqs_data/fig4_bbqs_data.{pdf,png}    draft Fig. 4
 
+Without the workbook, the figure is redrawn from the committed analysis/output/bbqs_aggregates.json.
+
 Run from the paper root with `make fig4`, or:
     uv run --no-project --with openpyxl --with matplotlib python analysis/bbqs_inventory.py
 """
@@ -15,6 +17,7 @@ from __future__ import annotations
 import csv
 import json
 import re
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -115,6 +118,7 @@ def figure(agg: dict, coverage: list[dict], out_base: Path) -> list[Path]:
     import matplotlib
 
     matplotlib.use("Agg")
+    matplotlib.rcdefaults()  # the same look whatever the local matplotlibrc
     import matplotlib.pyplot as plt
     from matplotlib.colors import ListedColormap
     from matplotlib.patches import Patch
@@ -168,16 +172,23 @@ def figure(agg: dict, coverage: list[dict], out_base: Path) -> list[Path]:
     paths = []
     for suffix in (".pdf", ".png"):
         p = out_base.with_suffix(suffix)
-        fig.savefig(p, dpi=200 if suffix == ".png" else None, bbox_inches="tight")
+        fig.savefig(p, dpi=200 if suffix == ".png" else None, bbox_inches="tight",
+                    metadata={"CreationDate": None} if suffix == ".pdf" else None)  # same PDF on every run
         paths.append(p)
     plt.close(fig)
     return paths
 
 
 def main() -> None:
-    agg = aggregate(load_awards())
-    OUT.mkdir(exist_ok=True)
-    (OUT / "bbqs_aggregates.json").write_text(json.dumps(agg, indent=1) + "\n")
+    aggregates = OUT / "bbqs_aggregates.json"
+    if INVENTORY.exists():
+        agg = aggregate(load_awards())
+        OUT.mkdir(exist_ok=True)
+        aggregates.write_text(json.dumps(agg, indent=1) + "\n")
+    else:
+        print(f"../{INVENTORY.relative_to(HERE.parents[1])} not found; Fig. 4 redrawn from the committed "
+              f"{aggregates.relative_to(HERE.parent)}", file=sys.stderr)
+        agg = json.loads(aggregates.read_text())
     for p in figure(agg, load_coverage(), FIG_OUT):
         print(p)
 

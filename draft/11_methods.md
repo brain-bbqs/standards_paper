@@ -24,7 +24,7 @@ Only aggregate counts are reported; no project-level information is shown [TODO-
 ## Guideline coverage of behavior types
 
 For each behavior type in the questionnaire list, we recorded whether the BBQS data standards guideline
-(version of 2026-10-09) [REF: BBQS guideline] gives a recommended representation in NWB, BIDS, and
+(version of 2026-12-07) [REF: BBQS guideline] gives a recommended representation in NWB, BIDS, and
 Psych-DS (supported), points to an extension or proposal in progress (in progress), or marks the
 entry as "TODO" or gives no entry (no guidance). The coding is in `analysis/behavior_coverage.csv`
 [TODO-C23].

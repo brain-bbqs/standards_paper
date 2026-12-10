@@ -91,6 +91,6 @@ questions about standards and extensions (R8) and connects projects with standar
 Synchronization (R4) is central to the program's scientific goals and is the "S" in its name.
 
 The process behind the guideline can also be adopted by other programs. A working group of project
-representatives and standards developers places the program's data types on the map, chooses a small
-set of interoperable standards for each layer, records where no standard yet exists, and maintains the
-guideline as a living document.
+representatives and standards developers places the program's data types on the map, chooses a small set
+of interoperable standards for each layer, records where no dedicated standard exists yet, and maintains
+the guideline as a living document.

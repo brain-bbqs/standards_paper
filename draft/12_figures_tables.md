@@ -95,15 +95,16 @@ only.
 ![Fig. 5](../bbqs-standards/content/guidelines/figures/bbqs-standards-stack.svg)
 
 Most BBQS data have a standard path to the archive, while work is under way to close some of the gaps.
-With a recommended technology in every layer, BBQS data types (bottom) reach the EMBER archive through NWB
-and the DANDI layout (orange), BIDS (green), or Psych-DS (grey). Many behavioral data, such as video, pose,
-events, and wearable sensors, fit more than one standard (thin lines, Table 3). The neural data then
-usually decide, i.e., behavior recorded with electrophysiology goes into the same NWB files, and behavior
-recorded with MRI or EEG into the same BIDS dataset, so that all streams share one timeline and one set of
-identifiers (Section 7). NWB and BIDS are being extended for some BBQS data (dashed), in some cases through
-companion proposals that keep the two standards aligned. Several common behaviors and behavior labels still
-have no standard (grey, Section 8). Ontologies (4) and schema languages (6) serve both organization layers,
-and LinkML translations of the DANDI and NWB schemas are planned. Status as of October 2026.
+With a recommended technology in every layer, BBQS data types (bottom) reach the EMBER archive through
+NWB and the DANDI layout (orange), BIDS (green), or Psych-DS (slate). Many behavioral data, such as
+video, pose, events, and wearable sensors, fit more than one standard (thin lines, Table 3). The neural
+data then usually decide, i.e., behavior recorded with electrophysiology goes into the same NWB files,
+and behavior recorded with MRI or EEG into the same BIDS dataset, so that all streams share one timeline
+and one set of identifiers (Section 7). NWB and BIDS are being extended for some BBQS data (dashed), in
+some cases through companion proposals that keep the two standards aligned. Several common behaviors and
+recording technologies still have no dedicated standard, and behavior labels no shared vocabulary (grey,
+Section 8). Ontologies (4) and schema languages (6) serve both organization layers, and LinkML
+translations of the DANDI and NWB schemas are planned. Status as of October 2026.
 
 ## Table 3 — Recommended standards for common BBQS data types
 
@@ -114,7 +115,7 @@ Psych-DS teams* [TODO-C17].
 | Data type | NWB | BIDS | Psych-DS | Notes |
 |---|---|---|---|---|
 | Extracellular ephys (spikes, LFP) | ✓ (recommended) | ext. (BEP032) | — | |
-| Intracellular ephys (patch clamp) | ✓ (recommended) | — | — | |
+| Intracellular ephys (patch clamp) | ✓ (recommended) | ext. (BEP032) | — | |
 | Calcium / optical physiology | ✓ (recommended) | — | — | |
 | EEG / MEG / iEEG, standalone | ✓ (combined studies) | ✓ (recommended) | — | EDF as interchange format |
 | MRI / fMRI / PET | — | ✓ (recommended) | — | |
@@ -127,7 +128,7 @@ Psych-DS teams* [TODO-C17].
 | Structured tasks / events | ✓ (core events since NWB 2.10; ndx-structured-behavior) | ✓ (task events) | — | HED in both |
 | Questionnaires / surveys | — | partial | ✓ (recommended) | |
 | EMG | — | ✓ (since BIDS 1.11) | — | |
-| Social interactions, feeding, facial expressions, home-cage monitoring, VR, force plates | — | — | — | **Gaps** (Section 8) |
+| Social interactions, feeding, facial expressions, home-cage monitoring, VR, force plates | — | — | — | **No dedicated standard yet** (Section 8) |
 
 ## Fig. 6 — Bridges and future directions
 
