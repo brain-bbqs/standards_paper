@@ -1,8 +1,9 @@
 # Display items
 
-Files: `figures/` (one folder per item; `figures/README.md`). Status: **spec** = described only; **draft** = generated draft exists; **poster** = redraw from poster.
-Scientific Data recommends at most 8 figures and 10 tables; the 6 figures and 3 tables fit (tables are kept here, not in the section files). Figure legends
-must total ≤350 words (F6).
+Files: `figures/` (one folder per item; `figures/README.md`).
+Status: **spec** = described only; **draft** = generated draft exists; **poster** = redraw from poster.
+Scientific Data recommends at most 8 figures and 10 tables; the 6 figures and 3 tables fit (tables are kept here, not in the section files).
+Figure legends must total ≤350 words (F6).
 
 | # | Item | Section | Status | Source / file |
 |---|---|---|---|---|
@@ -24,13 +25,10 @@ must total ≤350 words (F6).
 ![Fig. 1 design draft](../figures/fig1_ecosystem_map/fig1_ecosystem_map_design.png)
 
 **Sharing data, like sharing a video, relies on several technologies that each solve one problem.**
-Uploading a video looks like a single step but depends on six independently developed technologies: the
-codec that encodes the bytes (1), the MP4 file that keeps synchronized video, audio, and subtitles
-together (2), playlists that organize videos into series of episodes (3), standardized categories and
-hashtags (4), the platform that hosts and searches videos (5), and the upload form whose fields and rules
-come from a formal specification (6). Each corresponds to one layer of the neuroscience data standards
-ecosystem, numbered as in Table 1; callouts give neuroscience examples. No single technology makes a video
-shareable; it works because the layers fit together. The same holds for neuroscience data.
+Uploading a video looks like a single step but depends on six independently developed technologies: the codec that encodes the bytes (1), the MP4 file that keeps synchronized video, audio, and subtitles together (2), playlists that organize videos into series of episodes (3), standardized categories and hashtags (4), the platform that hosts and searches videos (5), and the upload form whose fields and rules come from a formal specification (6).
+Each corresponds to one layer of the neuroscience data standards ecosystem, numbered as in Table 1; callouts give neuroscience examples.
+No single technology makes a video shareable; it works because the layers fit together.
+The same holds for neuroscience data.
 
 ## Table 1 — Layers of the ecosystem
 
@@ -47,17 +45,15 @@ shareable; it works because the layers fit together. The same holds for neurosci
 
 ![Fig. 2 design draft](../figures/fig2_fair_levels/fig2_fair_levels_design.png)
 
-**Each level of FAIRness requires technologies from an additional layer.** Six levels of FAIRness
-(Table 2) drawn as a staircase. Each step is styled and numbered like the layer in Fig. 1 that adds it, and
-labelled with the FAIR principles it mainly addresses. An example
-dataset climbs the steps (raw binary file → bare HDF5 → validated NWB file → BIDS or DANDI-layout dataset →
-terms from NCBI Taxonomy, an atlas, and HED → DOI on DANDI or EMBER). Schema languages make levels 2 and 3
-machine-checkable.
+**Each level of FAIRness requires technologies from an additional layer.** Six levels of FAIRness (Table 2) drawn as a staircase.
+Each step is styled and numbered like the layer in Fig. 1 that adds it, and labelled with the FAIR principles it mainly addresses.
+An example dataset climbs the steps (raw binary file → bare HDF5 → validated NWB file → BIDS or DANDI-layout dataset → terms from NCBI Taxonomy, an atlas, and HED → DOI on DANDI or EMBER).
+Schema languages make levels 2 and 3 machine-checkable.
 
 ## Table 2 — Levels of FAIRness and the layers that enable them
 
-Each level is defined by what a third party can do with the data. Suppl. Table S1 maps the levels and
-layers to the indicators of the RDA FAIR Data Maturity Model.
+Each level is defined by what a third party can do with the data.
+Suppl. Table S1 maps the levels and layers to the indicators of the RDA FAIR Data Maturity Model.
 \* Schema languages make conformance at levels 2 and 3 machine-checkable.
 
 | Level | What the data offer | Layer that adds it | FAIR principles mainly addressed | Example |
@@ -73,44 +69,37 @@ layers to the indicators of the RDA FAIR Data Maturity Model.
 
 ![Fig. 3 draft](../figures/fig3_knowledge_graph/fig3_knowledge_graph.png)
 
-Knowledge graph of 72 technologies (nodes) and the 110 connections between them (edges; one line per pair
-of technologies, which may be linked by several relationships), drawn with the six layers as
-rows and the community in which each technology originated as columns; shared, domain-agnostic
-infrastructure (general, cross-species biology) is on the right. Edges are styled by scope: relationships
-between communities (red), within a community (grey), and with shared infrastructure (dashed). Dots mark
-relationships also recorded in a registry (RRID or FAIRsharing). Bridges between communities concentrate
-on BIDS, NWB, HED, and EMBER.
+Knowledge graph of 72 technologies (nodes) and the 110 connections between them (edges; one line per pair of technologies, which may be linked by several relationships), drawn with the six layers as rows and the community in which each technology originated as columns; shared, domain-agnostic infrastructure (general, cross-species biology) is on the right.
+Edges are styled by scope: relationships between communities (red), within a community (grey), and with shared infrastructure (dashed).
+Dots mark relationships also recorded in a registry (RRID or FAIRsharing).
+Bridges between communities concentrate on BIDS, NWB, HED, and EMBER.
 
 ## Fig. 4 — BBQS data and standards coverage
 
 ![Fig. 4 draft](../figures/fig4_bbqs_data/fig4_bbqs_data.png)
 
-**(a)** Species groups across 28 awards. **(b)** Behavioral and neural modalities (awards mentioning
-each). **(c)** Behavior types reported by projects (bars: number of awards, n = 22) and, for each, the
-level of guidance in NWB, BIDS, and Psych-DS (supported / in progress / no guidance). Aggregate data
-only.
+**(a)** Species groups across 28 awards.
+**(b)** Behavioral and neural modalities (awards mentioning each).
+**(c)** Behavior types reported by projects (bars: number of awards, n = 22) and, for each, the level of guidance in NWB, BIDS, and Psych-DS (supported / in progress / no guidance).
+Aggregate data only.
 
 ## Fig. 5 — The BBQS standards stack
 
 ![Fig. 5](../bbqs-standards/content/guidelines/figures/bbqs-standards-stack.svg)
 
 Most BBQS data have a standard path to the archive, while work is under way to close some of the gaps.
-With a recommended technology in every layer, BBQS data types (bottom) reach the EMBER archive through
-NWB and the DANDI layout (orange), BIDS (green), or Psych-DS (slate). Many behavioral data, such as
-video, pose, events, and wearable sensors, fit more than one standard (thin lines, Table 3). The neural
-data then usually decide, i.e., behavior recorded with electrophysiology goes into the same NWB files,
-and behavior recorded with MRI or EEG into the same BIDS dataset, so that all streams share one timeline
-and one set of identifiers (Section 7). NWB and BIDS are being extended for some BBQS data (dashed), in
-some cases through companion proposals that keep the two standards aligned. Several common behaviors and
-recording technologies still have no dedicated standard, and behavior labels no shared vocabulary (grey,
-Section 8). Ontologies (4) and schema languages (6) serve both organization layers, and LinkML
-translations of the DANDI and NWB schemas are planned. Status as of October 2026.
+With a recommended technology in every layer, BBQS data types (bottom) reach the EMBER archive through NWB and the DANDI layout (orange), BIDS (green), or Psych-DS (slate).
+Many behavioral data, such as video, pose, events, and wearable sensors, fit more than one standard (thin lines, Table 3).
+The neural data then usually decide, i.e., behavior recorded with electrophysiology goes into the same NWB files, and behavior recorded with MRI or EEG into the same BIDS dataset, so that all streams share one timeline and one set of identifiers (Section 7).
+NWB and BIDS are being extended for some BBQS data (dashed), in some cases through companion proposals that keep the two standards aligned.
+Several common behaviors and recording technologies still have no dedicated standard, and behavior labels no shared vocabulary (grey, Section 8).
+Ontologies (4) and schema languages (6) serve both organization layers, and LinkML translations of the DANDI and NWB schemas are planned.
+Status as of October 2026.
 
 ## Table 3 — Recommended standards for common BBQS data types
 
 ✓ supported; ext. = via an extension or proposal in progress; — no established representation yet.
-*Draft; to be checked by the NWB, BIDS, and
-Psych-DS teams* [TODO-C17].
+*Draft; to be checked by the NWB, BIDS, and Psych-DS teams* [TODO-C17].
 
 | Data type | NWB | BIDS | Psych-DS | Notes |
 |---|---|---|---|---|
@@ -134,19 +123,15 @@ Psych-DS teams* [TODO-C17].
 
 *Not yet drawn (spec only).*
 
-**(a)** Six types of bridges placed on the map (structural; schema language; semantic — schema
-elements; semantic — values; archive linking; dataset-level common data elements). **(b)** Future
-directions (living data, data reuse, integration across modalities and archives, AI and new technologies, coordination centers)
-and cross-cutting needs (education and training, outreach and community engagement, maintenance and
-support), redrawn from the poster.
+**(a)** Six types of bridges placed on the map (structural; schema language; semantic — schema elements; semantic — values; archive linking; dataset-level common data elements).
+**(b)** Future directions (living data, data reuse, integration across modalities and archives, AI and new technologies, coordination centers) and cross-cutting needs (education and training, outreach and community engagement, maintenance and support), redrawn from the poster.
 
 ## Supplementary Table S1 — The RDA FAIR indicators by level of FAIRness and layer
 
-All 41 indicators of the RDA FAIR Data Maturity Model [REF: RDA FDMM 2020] (prefix "RDA-" omitted; M =
-metadata, D = data) with their RDA priority, the level of FAIRness (Table 2) that mainly adds each indicator, the layers that contribute (● primary, ○ supporting; columns 1–6 are the layers numbered as in Table 1: 1 data formats, 2 file organization, 3 dataset organization, 4 ontologies & terminologies, 5 data archives, 6 schema languages), and the
-closest FAIRsFAIR metric used by F-UJI (v0.8; prefix "FsF-" omitted; — none) [REF: FAIRsFAIR metrics v0.8]. Primary / any
-contribution: (1) formats 2 / 4; (2) file organization 12 / 17; (3) dataset organization 9 / 19; (4) ontologies & terminologies 3 / 8; (5) archives 24 / 32; (6) schema languages 5 / 7. Level 5 indicators (F, A, R1.1, R1.2) are met when an archive publishes the record; F2 and R1.2 also
-rely on content from levels 2–3. *Draft; to be checked with a FAIR expert* [TODO-C6].
+All 41 indicators of the RDA FAIR Data Maturity Model [REF: RDA FDMM 2020] (prefix "RDA-" omitted; M = metadata, D = data) with their RDA priority, the level of FAIRness (Table 2) that mainly adds each indicator, the layers that contribute (● primary, ○ supporting; columns 1–6 are the layers numbered as in Table 1: 1 data formats, 2 file organization, 3 dataset organization, 4 ontologies & terminologies, 5 data archives, 6 schema languages), and the closest FAIRsFAIR metric used by F-UJI (v0.8; prefix "FsF-" omitted; — none) [REF: FAIRsFAIR metrics v0.8].
+Primary / any contribution: (1) formats 2 / 4; (2) file organization 12 / 17; (3) dataset organization 9 / 19; (4) ontologies & terminologies 3 / 8; (5) archives 24 / 32; (6) schema languages 5 / 7.
+Level 5 indicators (F, A, R1.1, R1.2) are met when an archive publishes the record; F2 and R1.2 also rely on content from levels 2–3.
+*Draft; to be checked with a FAIR expert* [TODO-C6].
 
 | Indicator | Short text | Priority | Level | 1 | 2 | 3 | 4 | 5 | 6 | How the layers contribute | FAIRsFAIR metric |
 |-----------|--------------------------|---------|:---:|:-:|:-:|:-:|:-:|:-:|:-:|-----------------------------|-------------|

@@ -1,0 +1,37 @@
+# Install once with `pre-commit install` (or `uvx pre-commit install`); then the hooks run on every commit.
+# Run on all files with `pre-commit run --all-files`.
+ci:
+  autoupdate_schedule: quarterly
+
+# Generated figures (matplotlib SVG) are written by scripts; the hooks leave them alone.
+exclude: \.svg$
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-yaml
+      - id: check-json
+      - id: check-toml
+      - id: check-added-large-files
+      - id: check-case-conflict
+      - id: check-merge-conflict
+      - id: check-symlinks
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+        args: [--markdown-linebreak-ext=md]
+
+  # One sentence per line in Markdown (see AGENTS.md). Needs Python 3.11 or newer.
+  - repo: https://github.com/con/sentence-lines-pre-commit
+    rev: v1.1.0
+    hooks:
+      - id: sentence-lines
+        args: [--split-lists]
+
+  - repo: https://github.com/codespell-project/codespell
+    rev: v2.4.3
+    hooks:
+      - id: codespell
+        # Author initials (Lawrence ND, Nichols TE) and a DOI (j.patter) in draft/13_references.md
+        args: [--ignore-words-list, "nd,te,patter"]
+        exclude: ^knowledge_graph/data/harvested/  # text harvested from registries

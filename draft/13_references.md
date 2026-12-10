@@ -1,9 +1,8 @@
 # References (working list)
 
-Keys match the `[REF: …]` markers in the draft. **Status:** ✓ = details recalled with confidence, still to
-be checked against the source before submission; ? = uncertain (authors, year, or venue must be
-verified); — = no reference identified yet. Limit for a Perspective is typically ~60 references (verify
-with the journal).
+Keys match the `[REF: …]` markers in the draft.
+**Status:** ✓ = details recalled with confidence, still to be checked against the source before submission; ? = uncertain (authors, year, or venue must be verified); — = no reference identified yet.
+Limit for a Perspective is typically ~60 references (verify with the journal).
 
 ## Standards, archives, registries
 
