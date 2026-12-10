@@ -30,6 +30,10 @@ BIDS is the most widely used example in neuroscience.
 Its file names, such as `sub-01_ses-02_task-rest`, encode the subject, session, and task.
 Psych-DS adapts the approach to psychological data.
 Archives and research groups define lightweight, BIDS-inspired layouts, such as the DANDI layout, the SPARC Dataset Structure, and NeuroBlueprint from the Neuroinformatics Unit at the Sainsbury Wellcome Centre [REF: NeuroBlueprint].
+Dataset organization standards can also cover more than the raw data of one experiment.
+In BIDS, a derivative dataset holds processed data, records the pipeline that generated it, and can point to the datasets it was computed from [REF: Poldrack 2024].
+Since version 1.10.1, BIDS also defines a study dataset, a top-level dataset whose components are the source data in their original formats, the raw data converted to BIDS, and the derivatives [REF: BIDS v1.10.1].
+BIDS thus provides a basic standard organization for a whole study, not only for a single raw or derivative dataset.
 A typical use is to organize the data from a full experiment.
 The video counterpart is a playlist or series, which groups related videos and names them, for example "season 1, episode 2", so that viewers know where each one belongs.
 
