@@ -44,21 +44,32 @@ The shared recording is once more the weak point.
 The videos of a session belong to both animals, so they are stored once, beside one animal's file, and referenced from the other, and the fact that two files are the two halves of one session, on one clock, is carried by matching session identifiers and a free-text description [TODO-C41].
 For hyperscanning that relation is the object of study.
 
-**Where the gaps are.**
-Across the three datasets, whatever belongs to a single subject is well supported, and the gaps all come from having more than one subject in a recording.
-Beyond the missing home for the shared recording itself, two further gaps follow.
-*Joint interactions*, behaviors that exist only between animals such as approach, chasing, or mounting, cannot be annotated as such, because the interval and event tables of the standards carry a label and a time but no defined reference to the subjects that take part or to the role of each.
-*Attribution* of actions to individuals is equally informal.
-Which pose track is which animal is recorded in track names and in the order of an array, identity can differ between the 2D tracks of each camera and the 3D result, and occasional identity swaps survive proofreading, so the statement that a given animal performed a given action rests on conventions outside the standard.
-These are the social behaviors that most BBQS projects study and that have no representation yet (Section 8).
+**Issues met in practice.**
+In all three conversions, whatever belongs to a single animal found its place without difficulty, and each issue arose where a recording holds more than one.
+*Naming the subject.*
+In MouseDyad-10M each pair became one subject, labeled with the identifiers of both animals.
+Nine animals recombine into many pairs, so the sessions of one animal are spread over several subject folders and can only be collected by parsing the labels.
+In SLAP-2M the animals were not identified individually across sessions, and the subject is a cohort labeled by the number of mice of each coat color.
+*Describing the subject.*
+The participants table has one row per pair or cohort.
+A mixed pair has no single sex, which is entered as unknown, and the age, strain, and genotype of each animal moved to an additional table of individual animals that tools written for the standard do not read.
+*Telling the animals apart.*
+The 3D pose files name each track after the animal, but the 2D files of each camera only number their tracks, so which track is which animal had to be confirmed with the laboratory, and a small fraction of frames keep identity swaps after proofreading.
+*Placing shared files.*
+In the ferret dataset the videos of a session are stored once, beside one animal's file, and referenced from the other by a relative path.
+Whoever downloads only the second animal's folder obtains references that do not resolve, and anything that describes the session as a whole, such as intervals of experimenter intervention, has to be written into both files.
+*Annotating interactions.*
+None of the three deposits contains annotations of social interactions yet.
+When they are added, a bout of approach, chasing, or mounting will have to name two animals and the role of each, and in the layout with one file per animal there is no evident file in which to write it.
+The general question of how the standards should represent several subjects is taken up in Section 8.
 
 **Interim guidance.**
-Until the standards support several subjects in one recording, which is under development for NWB and planned for BIDS [REF: ndx-multisubjects] [TODO-C37], we suggest five conventions.
+From these conversions we suggest five conventions for comparable data.
 Keep data that belong to one animal in that animal's own file or folder, where the existing mechanisms apply unchanged.
 Give every animal a persistent identifier, list all animals in one described table (R7), and state for each pose track which animal it is.
 Name shared recordings after the group in a documented and reproducible way, for example the sorted identifiers of its members.
 Where a session is split into one file per animal, use the same session identifier and the same clock in every file and name the partners in each.
-Annotate interactions in a table with explicit columns for the participating animals and their roles, with labels defined in machine-readable form (R6), so that the annotations can be converted once a standard representation exists.
+Annotate interactions in a table with explicit columns for the participating animals and their roles, with labels defined in machine-readable form (R6).
 
 ## Human use case
 
