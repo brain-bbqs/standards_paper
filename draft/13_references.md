@@ -97,6 +97,18 @@ Limit for a Perspective is typically ~60 references (verify with the journal).
 | Mathis 2018 | Mathis A et al. DeepLabCut: markerless pose estimation of user-defined body parts with deep learning. *Nat Neurosci* 21, 1281–1289 (2018). | ✓ |
 | Pereira 2022 | Pereira TD et al. SLEAP: a deep learning system for multi-animal pose tracking. *Nat Methods* 19, 486–495 (2022). | ✓ |
 
+## Use cases (added 2026-12-10)
+
+| Key | Reference | Status |
+|---|---|---|
+| Leonardis 2026 | Leonardis EJ, Oline SN, Tang I, Park J, Mimica B, Maree L, Afshar S, Timmermans O, Jiang J, Whitmire E, Zhu A, Wines T, Tye KM, Murthy M, Falkner AL, Pereira TD. LUC3D: Multi-animal 3D pose tracking in the browser. *bioRxiv* (posted 2026-11-18). doi:10.64898/2026.11.17.767188 | ✓ (checked 2026-12-10 against the bioRxiv record; preprint, update if published) |
+| MouseDyad-10M | Talmo Lab. MouseDyad-10M. Hugging Face dataset, https://huggingface.co/datasets/talmolab/mouse-dyad-10M (dataset card read 2026-12-10); EMBER dataset 000643 (embargoed, release expected shortly). | ? (no DOI found on the dataset card; cite the EMBER DOI once the dataset is published) |
+| SLAP-2M | Talmo Lab. SLAP-2M. Hugging Face dataset, https://huggingface.co/datasets/talmolab/slap-2m; EMBER dataset 000642 (embargoed, release expected shortly). | ? (no DOI found; cite the EMBER DOI once the dataset is published) |
+| Ferret hyperscanning | Zhang lab. Ferret hyperscanning (wireless electrophysiology in ferret dyads with five-camera video). EMBER dataset 000547 (embargoed, not expected to be public soon; NIH R34DA061924). | — (no citable record yet; needs the lab's agreement to be described before release) |
+| ndx-pose | ndx-pose: NWB extension for pose estimation data. https://github.com/rly/ndx-pose (cite a versioned release) | ? (authors, version; also needed for C18) |
+| BEP047 | BIDS Extension Proposal 047: video and audio recordings of behaving subjects. bids-specification pull request #2231 (not yet in a released BIDS version, see C17) | ? (cite the released specification once available) |
+| ndx-multisubjects | ndx-multisubjects: NWB extension for several subjects in one file. https://github.com/nehatk17/ndx-multisubjects (submitted to the NWB extension catalog, nwb-extensions/staged-extensions pull request #54) | ? (authors, status; see C37) |
+
 ## Context (from the poster's further reading)
 
 | Key | Reference | Status |
