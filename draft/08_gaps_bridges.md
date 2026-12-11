@@ -14,7 +14,11 @@ Comparing these entries with the behaviors BBQS projects actually record (Sectio
 
 Most of these data could already be stored with the generic mechanisms of NWB or BIDS, such as time series, intervals, events, and tables.
 Without dedicated data types, metadata, or a defined place in the file or dataset, however, different projects can store the same data in different ways [TODO-C24].
-Data from several interacting animals need more, because an NWB file or a BIDS subject folder describes one subject (below).
+Data from several interacting animals need more, because an NWB file or a BIDS subject folder describes one subject.
+The use cases above show the consequences in practice.
+A recording that several subjects share, such as a video of two animals, belongs to none of them, so projects name a group as the subject or split a session into one file per animal, each in its own way.
+A behavior that exists only between subjects cannot be annotated as such, because interval and event tables carry a label and a time but no defined reference to the subjects that take part or to the role of each.
+For the same reason, which individual performed an action rests on track names and array order, outside the standard.
 Guidance on using the existing mechanisms consistently would be a first step toward extending the standards.
 
 Overall, the standards support the *raw signals* of behavior well, including video, positions, time series, and events, but not yet the *behavioral constructs* that BBQS projects study, which are inherently multi-animal, multi-modal, and defined by annotation.
@@ -25,11 +29,11 @@ Common analysis protocols and tools that produce standardized results are theref
 Where a community converges on how an analysis is done, a standard representation of its results follows more easily, and a standard representation in turn makes results from different tools easier to compare.
 
 Representing behavioral constructs needs three things that cut across the map.
-The first is a dedicated data structure for annotated behavior over time, with intervals and events that carry labels, confidence, and provenance and may involve several individuals.
+The first is a dedicated data structure for annotated behavior over time, with intervals and events that carry labels, confidence, and provenance and may involve several individuals, each identified and with a stated role.
 The second is a shared vocabulary for behavior labels, and the third is a set of conventions for linking these annotations to the underlying video, pose, and neural data.
 
 Several of these gaps are recognized and are being actively addressed.
-Standards communities are extending their support for events and annotations, for links to external vocabularies, and for data from several interacting subjects, through NWB Enhancement Proposals and extensions and through BIDS Extension Proposals [REF: e.g., NWBEP001 and PyNWB 4.0 release; relevant BEPs] [TODO-C37].
+Standards communities are extending their support for events and annotations, for links to external vocabularies, and for data from several interacting subjects, through NWB Enhancement Proposals and extensions and through BIDS Extension Proposals [REF: e.g., NWBEP001 and PyNWB 4.0 release; ndx-multisubjects; relevant BEPs] [TODO-C37].
 Much remains to be done, in particular a shared vocabulary for behavior labels and a representation of annotated behavior that works across NWB, BIDS, and Psych-DS.
 
 ## Few bridges across communities
