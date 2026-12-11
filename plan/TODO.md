@@ -17,7 +17,7 @@ Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below
 
 | Section | Open items | Blocking submission? |
 |---|---|---|
-| 1. Decisions | D2, D4, D5, D8, D9, D10 | D4, D8, D10 |
+| 1. Decisions | D2, D4, D5, D8, D9, D10, D11 | D4, D8, D10, D11 |
 | 2. Actions | A1–A8, S1–S6 | A1, A2, A4, A5, A6, S1–S5 |
 | 3. Figures | F2–F6 | all |
 | 4. Claims | C1–C42 (41) | all, before submission |
@@ -52,6 +52,10 @@ Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below
 - [ ] **D10 — Community rule for bridges** *(OR, core)*.
   Adopt the proposal in `knowledge_graph/TODO.md` 1.2: a technology's *home* community is where it originated and is governed; other tags mean "communities served" and are reported separately.
   Determines the numbers in Section 4 (claim C25) and Fig. 3.
+- [ ] **D11 — Study and project organization: within layer 3 or a layer of its own?**
+  *(OR, YOH, core)*.
+  Section 2 now says, within dataset organization standards (layer 3), that one BIDS dataset can hold several experiments of a study, that since v1.10.1 a BIDS study dataset keeps it together with its source and derived data, and that experiments kept as separate datasets, in different standards or archives, are not covered.
+  The alternative, raised in the reviews of PRs #20 and #24, is a separate "study/project organization" layer for that cross-dataset level (EMBER projects, DANDI schema, BIDS study datasets), which would also let the paper name the lack of standards for organizing data across datasets and archives; it would change Fig. 1, Tables 1–3, the knowledge graph, and Fig. 5 (D8).
 
 ## 2. Actions (open)
 
