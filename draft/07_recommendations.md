@@ -5,7 +5,7 @@
 We developed the recommendations below in the BBQS Data Standards Working Group, as part of the BBQS data standards guideline [REF: BBQS guideline].
 Although they were developed for BBQS, they apply much more broadly to any study that combines neural and behavioral data, so we state them in general terms.
 At the end of this section, we describe how BBQS implements them.
-They are community guidance, not a ranking of standards, and the guideline is updated as standards evolve.
+They are community guidance, not a ranking of standards, and the guidelines are updated as standards evolve.
 Table 3 gives an overview by data type.
 
 ## Choosing standards
@@ -14,7 +14,10 @@ Table 3 gives an overview by data type.
 If behavior must be aligned precisely with neural recordings from the same session, store both in **NWB**, which keeps all streams on one timeline in one file.
 If the study is organized around many subjects and sessions with imaging or EEG, use **BIDS** as the dataset organization and include other data (including NWB files) within it where supported.
 If behavioral data are mainly tables, such as questionnaires, task responses, or ratings, use **Psych-DS**.
-The guideline gives detailed choices by recording technology and by behavior type [REF: BBQS guideline].
+The guidelines give detailed choices by recording technology and by behavior type [REF: BBQS guideline].
+Another way to think about this is to consider how data are currently structured for analysis. 
+If all modalities and data are contained in a single file (e.g., .h5 or .mat), this structure maps most closely to NWB. 
+Otherwise, consider BIDS or NWB within BIDS. 
 
 **R2. Expect to combine standards, and link them explicitly.**
 Multimodal studies will often need more than one standard, for example BIDS for MRI and NWB for electrophysiology in the same participants.
@@ -42,7 +45,7 @@ For behavior, ontologies such as the Neuro Behavior Ontology exist but are not y
 
 **R7. Describe every custom field.**
 All three standards allow custom metadata, for example additional table columns in NWB, custom JSON fields and TSV columns in BIDS, and user-defined variables in Psych-DS.
-Each custom field should have a clear name, a definition, units, type, and allowed values (a *data field descriptor*), so that it can be interpreted without the original lab.
+Each custom field should have a clear name, a definition, units, type, and allowed values (a *data field descriptor*), so that it can be interpreted without needing to contact the original data generators.
 
 ## When the standard does not fit
 
@@ -62,16 +65,20 @@ For very large recordings, separate raw and processed data into different files 
 For continuous, multi-day recordings, decide early how to split data into manageable pieces while keeping annotations that span them [TODO-C21].
 
 **R11. Deposit in an archive that accepts the standards, and standardize early.**
-Choose an archive that accepts the chosen standards and the privacy requirements of the data, for example DANDI for NWB, or OpenNeuro, NEMAR, or DABI for BIDS [TODO-C36].
+Choose an archive that accepts the chosen standards and the privacy requirements of the data.
+DANDI, EMBER, and DABI support NWB directly, and OpenNeuro, NEMAR, DABI, DANDI, and EMBER support BIDS (including NWB files where BIDS supports it) [TODO-C36]
 Converting data at the end of a project is costly and error-prone.
 Projects that adopt standards during acquisition and analysis also benefit from the standards' analysis tools, and can share data with collaborators through the archive rather than through general cloud storage [TODO-C22].
+
+**R12. Confirm that analyses conducted with unstandardized data can be recreated with the standardized version.**
+Generating figures and/or analyses used in research publications is a great way to check whether data has been standardized in a way that is minimally usable by other individuals who do not intimately know the details of how the data was collected. 
 
 ## Implementation in BBQS
 
 In BBQS, several of these recommendations are made concrete by the program's infrastructure.
-All BBQS data are deposited in EMBER, which accepts NWB, BIDS, Psych-DS, and DANDI-layout datasets and supports the privacy levels needed for identifiable human data (Section 6), so archive choice (R11) is settled for BBQS projects.
+All BBQS data are deposited in EMBER, which accepts NWB and BIDS, and DANDI-layout datasets, and supports the privacy levels needed for identifiable human data (Section 6), so archive choice (R11) is settled for BBQS projects.
 The BBQS Data Coordination and AI Center (DCAIC) is the first point of contact for questions about standards and extensions (R8) and connects projects with standards developers.
 Synchronization (R4) is central to the program's scientific goals and is the "S" in its name.
 
-The process behind the guideline can also be adopted by other programs.
-A working group of project representatives and standards developers places the program's data types on the map, chooses a small set of interoperable standards for each layer, records where no dedicated standard exists yet, and maintains the guideline as a living document.
+The process behind the guidelines can also be adopted by other programs.
+A working group of project representatives and standards developers places the program's data types on the map, chooses a small set of interoperable standards for each layer, records where no dedicated standard exists yet, and maintains the guidelines as a living document.
