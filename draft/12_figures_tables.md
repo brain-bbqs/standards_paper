@@ -133,23 +133,25 @@ This table provides general guidance for selecting NWB, BIDS, and Psych-DS based
 - **P** = Proposed or developing support.
 - **—** = No established representation identified.
 - **★** = Generally recommended standard for the specified data type.
+- **☆** = Alternative recommendation for the specified data type.
+
 
 | Data type | NWB | BIDS | Psych-DS | Notes |
 |---|---|---|---|---|
 | Extracellular ephys (spikes, LFP) | D ★ | P (BEP032) | — | |
-| Intracellular ephys (patch clamp) | D ★ | — | — | |
+| Intracellular ephys (patch clamp) | D ★ | P (BEP032) | — | |
 | Calcium / optical physiology | D ★ | — | — | |
-| EEG / MEG / iEEG | D/G | D ★ | - | NWB may be preferable in multimodal studies; EDF as interchange format |
+| EEG / MEG / iEEG | D/G (☆ for multimodal studies) | D ★ | - | EDF as interchange format |
 | MRI / fMRI / PET | — | D ★ | — | |
-| Optogenetic / electrical stimulation | D ★ | G | - | Generic event and stimulation parameter representations |
-| Raw behavioral video | D | P (BEP047) | G | NWB supports externally linked video; Psych-DS permits raw-file preservation |
-| Pose / motion tracking | D/G (ndx-pose, SpatialSeries) | D (Motion-BIDS) | G | Psych-DS for tabular coordinates and features |
-| Eye tracking | D | D | G | |
-| Wearable sensors | G | G | G | NWB - TimeSeries, BIDS - physio, Psych-DS - csv |
-| Audio / vocalizations | D/G (ndx-sound, TimeSeries) | P (BEP047) | — | |
-| Structured tasks / events | D | D | - | HED for event annotation where supported |
-| Questionnaires / surveys | G | G | D ★ | DynamicTable in NWB |
-| EMG | G | D ★ | G | NWB generic TimeSeries |
+| Optogenetic / electrical stimulation | D ★ | G | - |   |
+| Raw behavioral video | D (link external video) | P (BEP047) | G (include raw video) |   |
+| Pose / motion tracking | P ★  (ndx-pose) / G (SpatialSeries) | D (Motion-BIDS) | G (tabular coordinates and features) |   |
+| Eye tracking | D ★  | D ☆ | G | |
+| Wearable sensors | P (ndx-wearables) / G (TimeSeries) | G (physio)  | G |  |
+| Audio / vocalizations | D (ndx-sound) / G (TimeSeries) | P (BEP047) | — | |
+| Structured tasks / events | D | D | - | use HED for event annotation |
+| Questionnaires / surveys | G (DynamicTable) | G | D ★ |   |
+| EMG | G (TimeSeries) | D ★ | G |   |
 | Social interactions | G | G | G | Representation depends on the interaction measures |
 | Feeding / facial expressions / home-cage monitoring | G | G | G | Generic time series, events, or tabular representations |
 | Virtual reality (VR) | G | G | G | Experimental parameters, trajectories, and events |
