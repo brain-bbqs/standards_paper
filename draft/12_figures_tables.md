@@ -96,31 +96,8 @@ Several common behaviors and recording technologies still have no dedicated stan
 Ontologies (4) and schema languages (6) serve both organization layers, and LinkML translations of the DANDI and NWB schemas are planned.
 Status as of October 2026.
 
-## Table 3 — Recommended standards for common BBQS data types
 
-✓ supported; ext. = via an extension or proposal in progress; — no established representation yet.
-*Draft; to be checked by the NWB, BIDS, and Psych-DS teams* [TODO-C17].
-
-| Data type | NWB | BIDS | Psych-DS | Notes |
-|---|---|---|---|---|
-| Extracellular ephys (spikes, LFP) | ✓ (recommended) | ext. (BEP032) | — | |
-| Intracellular ephys (patch clamp) | ✓ (recommended) | ext. (BEP032) | — | |
-| Calcium / optical physiology | ✓ (recommended) | — | — | |
-| EEG / MEG / iEEG, standalone | ✓ (combined studies) | ✓ (recommended) | — | EDF as interchange format |
-| MRI / fMRI / PET | — | ✓ (recommended) | — | |
-| Optogenetic / electrical stimulation | ✓ (recommended) | — | — | |
-| Raw behavioral video | ✓ (linked MP4 etc.) | ext. (BEP047) | ✓ (raw folder) | |
-| Pose / motion tracking | ✓ (ndx-pose) | ✓ (Motion-BIDS) | tabular only | |
-| Eye tracking | ✓ | ✓ (since BIDS 1.11) | tabular only | |
-| Wearable sensors | ✓ (TimeSeries) | ✓ (physio recordings) | ✓ (CSV) | |
-| Audio / vocalizations | ✓ (TimeSeries + intervals) | ext. (BEP047) | — | |
-| Structured tasks / events | ✓ (core events since NWB 2.10; ndx-structured-behavior) | ✓ (task events) | — | HED in both |
-| Questionnaires / surveys | — | partial | ✓ (recommended) | |
-| EMG | — | ✓ (since BIDS 1.11) | — | |
-| Social interactions, feeding, facial expressions, home-cage monitoring, VR, force plates | — | — | — | **No dedicated standard yet** (Section 8) |
-
-
-## Table 3 - Alternate
+## Table 3 - Recommended standards for common BBQS data types
 
 **Table 3. Recommended data standards for common neuroscience and behavioral data types.**
 
