@@ -118,15 +118,15 @@ This table provides general guidance for selecting NWB, BIDS, and Psych-DS based
 | Extracellular ephys (spikes, LFP) | D ★ | P (BEP032) | — | |
 | Intracellular ephys (patch clamp) | D ★ | P (BEP032) | — | |
 | Calcium / optical physiology | D ★ | — | — | |
-| EEG / MEG / iEEG | D/G (☆ for multimodal studies) | D ★ | - | EDF as interchange format |
+| EEG / MEG / iEEG | D/G (☆ for multimodal studies) | D ★ | — | EDF as interchange format |
 | MRI / fMRI / PET | — | D ★ | — | |
-| Optogenetic / electrical stimulation | D ★ | G | - |   |
+| Optogenetic / electrical stimulation | D ★ | G | — |   |
 | Raw behavioral video | D (link external video) | P (BEP047) | G (include raw video) |   |
 | Pose / motion tracking | P ★  (ndx-pose) / G (SpatialSeries) | D (Motion-BIDS) | G (tabular coordinates and features) |   |
 | Eye tracking | D ★  | D ☆ | G | |
 | Wearable sensors | P (ndx-wearables) / G (TimeSeries) | G (physio)  | G |  |
 | Audio / vocalizations | D (ndx-sound) / G (TimeSeries) | P (BEP047) | — | |
-| Structured tasks / events | D | D | - | use HED for event annotation |
+| Structured tasks / events | D | D | — | use HED for event annotation |
 | Questionnaires / surveys | G (DynamicTable) | G | D ★ |   |
 | EMG | G (TimeSeries) | D ★ | G |   |
 | Social interactions | G | G | G | Representation depends on the interaction measures |
