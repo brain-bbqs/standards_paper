@@ -31,6 +31,10 @@ Its file names, such as `sub-01_ses-02_task-rest`, encode the subject, session, 
 Psych-DS adapts the approach to psychological data.
 Archives and research groups define lightweight, BIDS-inspired layouts, such as the DANDI layout, the SPARC Dataset Structure, and NeuroBlueprint from the Neuroinformatics Unit at the Sainsbury Wellcome Centre [REF: NeuroBlueprint].
 A typical use is to organize the data from a full experiment.
+BIDS can also organize all the data of a study that consists of several experiments.
+A single BIDS dataset can hold several experiments, for example as different tasks, sessions, or modalities.
+Since version 1.10.1, a BIDS study dataset keeps these data together with the source data in their original formats and with derived data, such as analysis results [REF: BIDS v1.10.1].
+A study dataset is built around a single such BIDS dataset, however, so it does not organize experiments that are kept as separate datasets, for example in different standards or archives.
 The video counterpart is a playlist or series, which groups related videos and names them, for example "season 1, episode 2", so that viewers know where each one belongs.
 
 **Ontologies and terminologies** solve the problem of defining what terms mean.
