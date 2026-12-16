@@ -96,28 +96,47 @@ Several common behaviors and recording technologies still have no dedicated stan
 Ontologies (4) and schema languages (6) serve both organization layers, and LinkML translations of the DANDI and NWB schemas are planned.
 Status as of October 2026.
 
-## Table 3 — Recommended standards for common BBQS data types
 
-✓ supported; ext. = via an extension or proposal in progress; — no established representation yet.
-*Draft; to be checked by the NWB, BIDS, and Psych-DS teams* [TODO-C17].
+## Table 3 - Recommended standards for common BBQS data types
+
+**Table 3. Recommended data standards for common neuroscience and behavioral data types.**
+
+This table provides general guidance for selecting NWB, BIDS, and Psych-DS based on the types of data collected. Recommendations reflect the availability of dedicated, modality-specific representations and more flexible generic representations. These recommendations are not prescriptive, and the standards are not mutually exclusive. A dataset may combine dedicated and generic representations within a single standard or across multiple standards to preserve data quality, facilitate reuse, and minimize unnecessary transformation of the original data.
+
+**Legend:**
+
+- **D** = Dedicated support through a core schema or established extension.
+- **G** = Generic support through general-purpose structures (e.g., time series, tabular data, or event representations).
+- **P** = Proposed or developing support.
+- **—** = No established representation identified.
+- **★** = Generally recommended standard for the specified data type.
+- **☆** = Alternative recommendation for the specified data type.
+
 
 | Data type | NWB | BIDS | Psych-DS | Notes |
 |---|---|---|---|---|
-| Extracellular ephys (spikes, LFP) | ✓ (recommended) | ext. (BEP032) | — | |
-| Intracellular ephys (patch clamp) | ✓ (recommended) | ext. (BEP032) | — | |
-| Calcium / optical physiology | ✓ (recommended) | — | — | |
-| EEG / MEG / iEEG, standalone | ✓ (combined studies) | ✓ (recommended) | — | EDF as interchange format |
-| MRI / fMRI / PET | — | ✓ (recommended) | — | |
-| Optogenetic / electrical stimulation | ✓ (recommended) | — | — | |
-| Raw behavioral video | ✓ (linked MP4 etc.) | ext. (BEP047) | ✓ (raw folder) | |
-| Pose / motion tracking | ✓ (ndx-pose) | ✓ (Motion-BIDS) | tabular only | |
-| Eye tracking | ✓ | ✓ (since BIDS 1.11) | tabular only | |
-| Wearable sensors | ✓ (TimeSeries) | ✓ (physio recordings) | ✓ (CSV) | |
-| Audio / vocalizations | ✓ (TimeSeries + intervals) | ext. (BEP047) | — | |
-| Structured tasks / events | ✓ (core events since NWB 2.10; ndx-structured-behavior) | ✓ (task events) | — | HED in both |
-| Questionnaires / surveys | — | partial | ✓ (recommended) | |
-| EMG | — | ✓ (since BIDS 1.11) | — | |
-| Social interactions, feeding, facial expressions, home-cage monitoring, VR, force plates | — | — | — | **No dedicated standard yet** (Section 8) |
+| Extracellular ephys (spikes, LFP) | D ★ | P (BEP032) | — | |
+| Intracellular ephys (patch clamp) | D ★ | P (BEP032) | — | |
+| Calcium / optical physiology | D ★ | — | — | |
+| EEG / MEG / iEEG | D/G (☆ for multimodal studies) | D ★ | — | EDF as interchange format |
+| MRI / fMRI / PET | — | D ★ | — | |
+| Optogenetic / electrical stimulation | D ★ | G | — |   |
+| Raw behavioral video | D (link external video) | P (BEP047) | G (include raw video) |   |
+| Pose / motion tracking | P ★  (ndx-pose) / G (SpatialSeries) | D (Motion-BIDS) | G (tabular coordinates and features) |   |
+| Eye tracking | D ★  | D ☆ | G | |
+| Wearable sensors | P (ndx-wearables) / G (TimeSeries) | G (physio)  | G |  |
+| Audio / vocalizations | D (ndx-sound) / G (TimeSeries) | P (BEP047) | — | |
+| Structured tasks / events | D | D | — | use HED for event annotation |
+| Questionnaires / surveys | G (DynamicTable) | G | D ★ |   |
+| EMG | G (TimeSeries) | D ★ | G |   |
+| Social interactions | G | G | G | Representation depends on the interaction measures |
+| Feeding / facial expressions / home-cage monitoring | G | G | G | Generic time series, events, or tabular representations |
+| Virtual reality (VR) | G | G | G | Experimental parameters, trajectories, and events |
+| Force plates | G | G | G | Multidimensional time series or tabular representations |
+
+Dedicated representations are generally preferable when available and appropriate. However, generic representations may be sufficient when they preserve the original data and provide adequate metadata for interpretation and reuse. The absence of dedicated support does not necessarily indicate that a data type cannot be accommodated within a standard. Similarly, the ability to store a raw file does not imply standardized semantic support for its contents.
+
+*Draft; classifications and recommendations to be reviewed by the NWB, BIDS, and Psych-DS teams [TODO-C17].*
 
 ## Fig. 6 — Bridges and future directions
 
