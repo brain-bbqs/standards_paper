@@ -1,19 +1,44 @@
 # Use cases: the standards in practice
 
-*(new section for issue #18; target ~1,100 words; placed between Sections 7 and 8, section number to be assigned)*
+*(new section for issue #18; target ~1,700 words; placed between Sections 7 and 8, section number to be assigned)*
 
-To show how the recommendations hold up on real data, we follow BBQS datasets that are being prepared for publication on EMBER, a series of three from animals and one from humans.
+To show how the recommendations hold up on real data, we follow BBQS datasets that are published or being prepared for publication on EMBER.
+The first is a single-subject dataset for which the existing standards work as intended, the second comes from humans, and the last is a series of three animal datasets with several subjects in each recording.
 For each we describe what the current standards already carry well, where they fall short, and what we suggest in the interim.
 
-## Animal use case: from two mice to two brains
+## One subject: the standards working as intended
 
-We follow three datasets of increasing experimental complexity.
+We begin with a dataset for which the existing standards suffice.
+A study of how mice sniff food while feeding recorded freely foraging animals one at a time, with a high-speed camera below the animal and further views from above and from the side, a thermistor implanted in the nasal cavity to measure breathing, and optogenetic manipulation of the olfactory bulb and motor cortex [REF: Gao 2026].
+Hands, nose, and nares were tracked in the videos with DeepLabCut.
+A subset of the data is available on EMBER as NWB files (dataset 000463) [TODO-C43].
+
+Every part of this experiment has a defined place.
+*One subject* per session matches the unit that an NWB file describes, so the species, sex, age, and genotype of the animal are stated once and apply to everything in the file.
+The *video* of each camera is its own series, and the *pose* estimated from it is stored with its skeleton and a confidence per keypoint and linked to the video it came from (R3).
+The *thermistor* signal is a time series with its unit and sampling rate, which needs no extension.
+*Optogenetic stimulation* has dedicated types for the light stimulus and for the site and wavelength at which it is delivered.
+*Synchronization* is by design.
+The exposure signal of the cameras was digitized by the same acquisition system as the thermistor, so each video frame has a time on the clock of the breathing signal, and all streams share the one timeline of the file (R4).
+Finally, the standard keeps *acquisition and processing* apart.
+The signals as acquired, such as the thermistor voltage, the camera exposure and trigger pulses, and the videos, are distinguished from results derived from them, such as the pose, so a reader can tell what was measured from what was computed and can recompute the latter with a newer model.
+
+Nothing in this dataset had to be invented or placed by convention.
+The remaining use cases start from this baseline and add what it lacks.
+
+## Human use case
+
+*To be added: the human dataset has not been selected yet (issue #18)* [TODO-C42].
+
+## Several subjects: from two mice to two brains
+
+We then follow three animal datasets of increasing experimental complexity, each with more than one subject in a recording.
 The first introduces the problem with two animals, the second adds animals and cameras, and the third adds neural recordings.
 
 **Two mice, five cameras.**
 MouseDyad-10M is a collection of proofread, multi-camera, triangulated 3D pose of freely interacting mice, released with the LUC3D tool for multi-animal 3D labeling and tracking [REF: Leonardis 2026].
 It holds 55 sessions of about 20 minutes, in each of which a male and a female mouse are filmed by five hardware-synchronized cameras at 150 frames per second and tracked with a 15-node skeleton, which gives about 10 million frames per camera and 20 million 3D poses [REF: MouseDyad-10M] [TODO-C39].
-Much of this already has a place in the standards.
+As in the single-subject case, much of this already has a place in the standards.
 The *pose* content maps onto existing mechanisms.
 A skeleton with named nodes and edges, the manually labeled frames used for training, and the estimates produced at inference with a confidence per keypoint all have a defined representation in ndx-pose for NWB, to which pose tools such as SLEAP and DeepLabCut can export (R3) [REF: ndx-pose; Pereira 2022; Mathis 2018] [TODO-C40].
 The link from each keypoint to the skeleton, the source video, and the model is therefore preserved rather than left to file names.
@@ -70,7 +95,3 @@ Give every animal a persistent identifier, list all animals in one described tab
 Name shared recordings after the group in a documented and reproducible way, for example the sorted identifiers of its members.
 Where a session is split into one file per animal, use the same session identifier and the same clock in every file and name the partners in each.
 Annotate interactions in a table with explicit columns for the participating animals and their roles, with labels defined in machine-readable form (R6).
-
-## Human use case
-
-*To be added: the human dataset has not been selected yet (issue #18)* [TODO-C42].

@@ -1,6 +1,6 @@
 # Paper TODO
 
-*Last updated 2026-12-10.
+*Last updated 2026-12-18.
 Draft: `draft/` (Sections 1–10, statements, Methods, figure registry, references; main text ≈ 7,700 words incl. tables, abstract 169/170 words).
 Figures: `figures/`.
 Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below).*
@@ -20,7 +20,7 @@ Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below
 | 1. Decisions | D2, D4, D5, D8, D9, D10, D11 | D4, D8, D10, D11 |
 | 2. Actions | A1–A8, S1–S6 | A1, A2, A4, A5, A6, S1–S5 |
 | 3. Figures | F2–F6 | all |
-| 4. Claims | C1–C42 (41) | all, before submission |
+| 4. Claims | C1–C43 (42) | all, before submission |
 | 5. Knowledge graph | see `knowledge_graph/TODO.md` | 1.1–1.3 (Fig. 3, Section 4 results) |
 
 ---
@@ -162,6 +162,7 @@ Rebuild generated figures with `make figures`.
 | C40 | use cases | Pose (skeleton, labeled training frames, inference output with confidence) is carried by ndx-pose; each camera is one BEP047 video with a recording label and start time; frame index is simultaneous across cameras; 000643 is among the first uses of BEP047 on real data; in the ferret dataset each animal's electrophysiology is in its own NWB file and the camera trigger recorded by the electrophysiology system places video on the neural timeline | The MouseDyad-10M and SLAP-2M deposits keep the pose in native SLEAP files under `derivatives/`, with the NWB conversion planned: say so in the text, or convert first. Hardware triggering is stated for MouseDyad-10M but unconfirmed for SLAP-2M. In the ferret conversion the frame-trigger alignment is a planned follow-up, the videos currently start at the recording start, and no pose is included yet: keep the wording as capability ("can be placed") or update when done. Check the ndx-pose description with the NWB team and the BEP047 statement with the BIDS team | CB; teams (NWB, BIDS) |
 | C41 | use cases, 8 | Issues met in the three conversions: pair or cohort as the BIDS subject (nine MouseDyad-10M animals in many pairs; SLAP-2M animals not identified across sessions, cohorts by coat-color counts); sex of a pair entered as unknown and per-animal metadata in an additional table; 2D tracks numbered while 3D tracks are named by animal, with residual identity swaps; ferret videos stored beside one animal's NWB file and referenced from the other, session-level intervals written into both files; no annotations of interactions in any of the three deposits yet | All of this is from the EMBER conversion notes (brain-bbqs/data-ingest-task-force): confirm each point with the conversion team, and ask the Talmo and Zhang labs whether they agree to these issues being named for their datasets, in particular that SLAP-2M animals were not individually identified. Confirm that no deposit contains interaction annotations. Agree the five interim conventions with the WG and add them to the guideline. Per review of PR #23, this section stays with issues met in practice; the ecosystem-wide gaps (multi-subject support in NWB and BIDS, ndx-multisubjects, C37) belong to Section 8, which now states them in general form after C24 (shared recordings belong to no subject; interval and event tables have no defined reference to participating subjects or roles; attribution rests on track names and array order): confirm these with the NWB, BIDS and HED teams | CB; WG; teams |
 | C42 | use cases | Human use case | Select the dataset (issue #18), invite its authors, and write the subsection with the same structure (what works, gaps, interim guidance) | CB, AK (Alireza Kazemi) |
+| C43 | use cases | Single-subject use case (Gao 2026, EMBER 000463): one mouse per session; bottom, top and side cameras; DeepLabCut pose of hands, nose and nares; nasal thermistor; optogenetic manipulation; camera exposure digitized with the thermistor signal; acquired and processed data kept apart; everything has a defined place in NWB | The experiment is described from the article's Methods (PMC copy). **The contents of 000463 were not inspected** (the EMBER page needs a browser): confirm against the files that (a) the optogenetic sessions are in the deposit and stored with the NWB optogenetics types, which the BBQS conversion notes for this lab do not mention (they list thermistor, sound, camera exposure and trigger channels, videos and DeepLabCut pose); (b) the pose is stored with ndx-pose and linked to its video; (c) how acquisition and processing are separated: the conversion notes describe two files per session, a raw one with the 50 kHz signals and a processed one with videos and pose, both under `acquisition`; (d) subject metadata are real, since the conversion notes say they are placeholders in the current converter; (e) the access status and DOI of 000463. Soften "nothing had to be invented" if any of these fails | CB; Shepherd lab |
 
 ## 5. Knowledge graph (summary of `knowledge_graph/TODO.md`)
 
