@@ -22,7 +22,7 @@ The *video* is its own series, and the *pose* estimated from it is stored with i
 The *thermistor* signal is a time series with its unit and sampling rate, which needs no extension as a generic analog signal, well-annotated by its name and description.
 *Optogenetic stimulation* has dedicated types for the light stimulus and for the site and wavelength at which it is delivered.
 All timestamps in each file are easily aligned to the session start time, as the NWB Inspector best practice states [REF: NWB Inspector].
-The exposure signal of the camera was digitized by the same acquisition system as the thermistor, so each video frame has a time on the clock of the breathing signal, and all streams share the one timeline of the file (R4).
+Specifically, the exposure signal of the camera was digitized by the same acquisition system as the thermistor, so each video frame has a time on the clock of the breathing signal, and all streams share the one timeline of the file (R4).
 Finally, the standard keeps *acquisition and processing* apart.
 The signals as acquired, such as the thermistor voltage, the camera exposure and trigger pulses, and the videos, are distinguished from results derived from them, such as the pose, so a reader can tell what was measured from what was computed and can recompute the latter with a newer model.
 
