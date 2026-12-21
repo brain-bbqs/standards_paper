@@ -31,7 +31,6 @@ Nothing in this dataset had to be invented or placed by convention.
 
 ## Several subjects: from two mice to two brains
 
-We then follow three animal datasets of increasing experimental complexity, each with more than one subject in a recording.
 The first two datasets introduce the problems with more than one animal; then the third adds the complexity of synchronized neural recordings to the mix.
 
 **Two mice, five cameras.**
