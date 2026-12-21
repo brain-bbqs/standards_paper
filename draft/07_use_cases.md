@@ -32,7 +32,7 @@ Nothing in this dataset had to be invented or placed by convention.
 ## Several subjects: from two mice to two brains
 
 We then follow three animal datasets of increasing experimental complexity, each with more than one subject in a recording.
-The first introduces the problem with two animals, the second adds animals and cameras, and the third adds neural recordings.
+The first two datasets introduce the problems with more than one animal; then the third adds the complexity of synchronized neural recordings to the mix.
 
 **Two mice, five cameras.**
 MouseDyad-10M is a collection of proofread, multi-camera, triangulated 3D pose of freely interacting mice, released with the LUC3D tool for multi-animal 3D labeling and tracking [REF: Leonardis 2026].
