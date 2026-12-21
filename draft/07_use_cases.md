@@ -14,9 +14,9 @@ Behavior was captured with a high-speed camera capturing a side view of the subj
 Selective optogenetic manipulation of the olfactory bulb and motor cortex was performed simultaneously.
 Readers are encouraged to find the full details in the primary manuscript [REF: Gao 2026].
 Hands, nose, and nares were tracked in the videos with DeepLabCut.
-The data are available on EMBER as NWB files (dataset 000463) [TODO-C43].
+The data are available on EMBER as NWB files (dataset 000463) [TODO: add DOI].
 
-Every data stream in this experiment has a defined place in the NWB Schema.
+Every data stream in this experiment has a defined place in the NWB Schema [TODO-C43].
 *One subject* per session matches the unit that an NWB file describes, so the species, sex, age, and genotype of the animal are stated once and apply to everything in the file.
 The *video* is its own series, and the *pose* estimated from it is stored with its skeleton and a confidence per keypoint and linked to the video it came from (R3).
 The *thermistor* signal is a time series with its unit and sampling rate, which needs no extension as a generic analog signal, well-annotated by its name and description.
