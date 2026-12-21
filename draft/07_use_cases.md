@@ -9,17 +9,20 @@ For each we describe what the current standards already carry well, where they f
 ## One subject: the standards working as intended
 
 We begin with a dataset for which the existing standards suffice.
-A study of how mice sniff food while feeding recorded freely foraging animals one at a time, with a high-speed camera below the animal and further views from above and from the side, a thermistor implanted in the nasal cavity to measure breathing, and optogenetic manipulation of the olfactory bulb and motor cortex [REF: Gao 2026].
+This study of how mice sniff food while feeding recorded freely foraging animals one at a time.
+Behavior was captured with a high-speed camera capturing a side view of the subject and a thermistor implanted in the nasal cavity to measure breathing.
+Selective optogenetic manipulation of the olfactory bulb and motor cortex was performed simultaneously.
+Readers are encouraged to find the full details in the primary manuscript [REF: Gao 2026].
 Hands, nose, and nares were tracked in the videos with DeepLabCut.
 A subset of the data is available on EMBER as NWB files (dataset 000463) [TODO-C43].
 
 Every part of this experiment has a defined place.
 *One subject* per session matches the unit that an NWB file describes, so the species, sex, age, and genotype of the animal are stated once and apply to everything in the file.
-The *video* of each camera is its own series, and the *pose* estimated from it is stored with its skeleton and a confidence per keypoint and linked to the video it came from (R3).
+The *video* is its own series, and the *pose* estimated from it is stored with its skeleton and a confidence per keypoint and linked to the video it came from (R3).
 The *thermistor* signal is a time series with its unit and sampling rate, which needs no extension.
 *Optogenetic stimulation* has dedicated types for the light stimulus and for the site and wavelength at which it is delivered.
 *Synchronization* is by design.
-The exposure signal of the cameras was digitized by the same acquisition system as the thermistor, so each video frame has a time on the clock of the breathing signal, and all streams share the one timeline of the file (R4).
+The exposure signal of the camera was digitized by the same acquisition system as the thermistor, so each video frame has a time on the clock of the breathing signal, and all streams share the one timeline of the file (R4).
 Finally, the standard keeps *acquisition and processing* apart.
 The signals as acquired, such as the thermistor voltage, the camera exposure and trigger pulses, and the videos, are distinguished from results derived from them, such as the pose, so a reader can tell what was measured from what was computed and can recompute the latter with a newer model.
 
