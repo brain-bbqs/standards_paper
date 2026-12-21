@@ -3,7 +3,7 @@
 *(new section for issue #18; target ~1,700 words; placed between Sections 7 and 8, section number to be assigned)*
 
 To show how the recommendations hold up on real data, we follow BBQS datasets that are published or being prepared for publication on EMBER.
-The first is a single-subject dataset for which the existing standards work as intended, the second comes from humans, and the last is a series of three animal datasets with several subjects in each recording.
+We start with a single-subject dataset for which the existing standards work as intended, then proceed to discuss privacy challenges involving data from human participants, and end with a series of multi-animal experiments with several synchronized data streams in each recording.
 For each we describe what the current standards already carry well, where they fall short, and what we suggest in the interim.
 
 ## One subject: the standards working as intended
@@ -28,7 +28,7 @@ The remaining use cases start from this baseline and add what it lacks.
 
 ## Human use case
 
-*To be added: the human dataset has not been selected yet (issue #18)* [TODO-C42].
+*To be added, on the privacy challenges of data from human participants: the human dataset has not been selected yet (issue #18)* [TODO-C42].
 
 ## Several subjects: from two mice to two brains
 
