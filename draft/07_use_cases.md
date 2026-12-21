@@ -31,8 +31,6 @@ Nothing in this dataset had to be invented or placed by convention.
 
 ## Several subjects: from two mice to two brains
 
-The first two datasets introduce the problems with more than one animal; then the third adds the complexity of synchronized neural recordings to the mix.
-
 **Two mice, five cameras.**
 MouseDyad-10M is a collection of proofread, multi-camera, triangulated 3D pose of freely interacting mice, released with the LUC3D tool for multi-animal 3D labeling and tracking [REF: Leonardis 2026].
 It holds 55 sessions of about 20 minutes, in each of which a male and a female mouse are filmed by five hardware-synchronized cameras at 150 frames per second and tracked with a 15-node skeleton, which gives about 10 million frames per camera and 20 million 3D poses [REF: MouseDyad-10M] [TODO-C39].
