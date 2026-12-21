@@ -23,7 +23,6 @@ The *thermistor* signal is a time series with its unit and sampling rate, which 
 *Optogenetic stimulation* has dedicated types for the light stimulus and for the site and wavelength at which it is delivered.
 All timestamps in each file are easily aligned to the session start time, as the NWB Inspector best practice states [REF: NWB Inspector].
 Specifically, the exposure signal of the camera was digitized by the same acquisition system as the thermistor, so each video frame has a time on the clock of the breathing signal, and all streams share the one timeline of the file (R4).
-
 Nothing in this dataset had to be invented or placed by convention.
 
 ## Human use case
