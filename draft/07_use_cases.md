@@ -19,7 +19,7 @@ The data are available on EMBER as NWB files (dataset 000463) [TODO-C43].
 Every data stream in this experiment has a defined place in the NWB Schema.
 *One subject* per session matches the unit that an NWB file describes, so the species, sex, age, and genotype of the animal are stated once and apply to everything in the file.
 The *video* is its own series, and the *pose* estimated from it is stored with its skeleton and a confidence per keypoint and linked to the video it came from (R3).
-The *thermistor* signal is a time series with its unit and sampling rate, which needs no extension.
+The *thermistor* signal is a time series with its unit and sampling rate, which needs no extension as a generic analog signal, well-annotated by its name and description.
 *Optogenetic stimulation* has dedicated types for the light stimulus and for the site and wavelength at which it is delivered.
 *Synchronization* is by design.
 The exposure signal of the camera was digitized by the same acquisition system as the thermistor, so each video frame has a time on the clock of the breathing signal, and all streams share the one timeline of the file (R4).
