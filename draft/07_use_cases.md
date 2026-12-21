@@ -14,7 +14,7 @@ Behavior was captured with a high-speed camera capturing a side view of the subj
 Selective optogenetic manipulation of the olfactory bulb and motor cortex was performed simultaneously.
 Readers are encouraged to find the full details in the primary manuscript [REF: Gao 2026].
 Hands, nose, and nares were tracked in the videos with DeepLabCut.
-A subset of the data is available on EMBER as NWB files (dataset 000463) [TODO-C43].
+The data are available on EMBER as NWB files (dataset 000463) [TODO-C43].
 
 Every data stream in this experiment has a defined place in the NWB Schema.
 *One subject* per session matches the unit that an NWB file describes, so the species, sex, age, and genotype of the animal are stated once and apply to everything in the file.
