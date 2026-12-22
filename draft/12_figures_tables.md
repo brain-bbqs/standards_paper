@@ -41,6 +41,8 @@ The same holds for neuroscience data.
 | 5 | Data archives | Publish, share, and discover content | Publish a series of datasets on a topic | DANDI, EMBER, OpenNeuro, NEMAR, DABI, BIL, BossDB, NDA, EBRAINS, SPARC |
 | 6 | Schema languages | Provide a formal language for the structure and rules of data | Formally define file organization standards, dataset organization standards, and ontologies | JSON Schema, XML Schema, RDF/OWL, LinkML, HDMF |
 
+Not shown as layers: reporting guidelines, persistent identifiers, data access interfaces, versioning and provenance, and licences and data-use terms (Section 2, "What the map leaves out").
+
 ## Fig. 2 — The layers of the ecosystem and the levels of FAIRness they enable
 
 ![Fig. 2 design draft](../figures/fig2_fair_levels/fig2_fair_levels_design.png)

@@ -45,6 +45,9 @@ Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below
     Our contribution is splitting FAIRsharing's single "model and format" type into dataset organization, file organization, formats, and schema languages.
   - [ ] Cover what the map leaves out (reporting guidelines / minimum information such as COBIDAS, ARRIVE, CDEs; persistent identifiers; access protocols / APIs; provenance; policies and licences) in one paragraph and a note under Table 1, not as more layers.
     State that modelling standards (NeuroML, SONATA, PyNN) are out of scope.
+    Proposed text: Section 2, "What the map leaves out", and the note under Table 1 (claim C43); to be confirmed *(OR)*.
+    Common data elements are only pointed to there, because Section 8 treats them as dataset-level bridges.
+    The "relation to existing classifications" paragraph (above) can extend the FAIRsharing sentence under that heading.
   - [ ] Stack geometry for Fig. 5, now the only stack diagram (Figs. 1 and 2 have none): keep six stacked layers, or draw a four-level structural stack (archives, dataset organization, file organization, formats) with ontologies/terminologies and schema languages as cross-cutting columns.
     The design draft (F10, v3) uses the four-level structural stack, with ontologies (4) and schema languages (6) as side panels next to the file and dataset organization rows.
 - [ ] **D9 — Journal logistics** *(OR)*.
@@ -126,6 +129,7 @@ Rebuild generated figures with `make figures`.
 | C3 | 1 | AI raises the value of consistently structured data | Citation (AI-readiness / foundation models) or soften | Claude |
 | C4 | 2 | Ontologies and terminologies in one layer | Team confirmation (D5); optional citation | core |
 | C5 | 2 | Origin and funding of standards (research vs. vendor vs. archive) | NWB, BIDS, and DICOM are cited; name and cite one or two archive- or consortium-specific standards (e.g., DANDI layout, SPARC SDS) | Claude |
+| C43 | 2 | Versioning, provenance, licences, and data-use terms apply across the layers; machine-readable standards exist for them (W3C PROV, SPDX, Data Use Ontology) and technologies on any layer can adopt them | Team confirmation (D8). Which technologies on the map already use them: the DANDI metadata schema uses SPDX licence identifiers and PROV-style fields (`wasGeneratedBy`, `wasDerivedFrom`); BIDS has `License` (its own abbreviations, not SPDX) and `GeneratedBy`; no use of the Data Use Ontology found in NWB, BIDS, or DANDI (it comes from genomics; keep it only if wanted for human data) | YOH, core |
 | C6 | 3 | Six levels of FAIRness (Table 2), one per layer that adds a capability; mapped to the RDA FAIR Data Maturity Model in Suppl. Table S1; schema languages enable levels 2–3 | Check the level and layer assignments of the RDA indicators in Suppl. Table S1 with a FAIR expert; check FAIRsFAIR v0.8 metric IDs against the specification. F-UJI demonstration on example datasets deferred until after this review | core (FAIR expert); Claude for F-UJI |
 | C7 | 5, Methods | BBQS inventory statistics | Clearance (A2); name, date, and maintainer of the inventory | BBQS |
 | C8 | 5 | 13 species groups | Check "fish" and "fly" entries (is "fish" zebrafish?) and whether any award is missed | Claude |

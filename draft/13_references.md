@@ -70,8 +70,11 @@ Limit for a Perspective is typically ~60 references (verify with the journal).
 |---|---|---|
 | Sansone 2012 | Sansone S-A et al. Toward interoperable bioscience data. *Nat Genet* 44, 121–126 (2012). | ✓ |
 | Nichols 2017 (COBIDAS) | Nichols TE et al. Best practices in data analysis and sharing in neuroimaging using MRI. *Nat Neurosci* 20, 299–303 (2017). | ✓ |
-| ARRIVE 2020 | Percie du Sert N et al. The ARRIVE guidelines 2.0. *PLoS Biol* 18, e3000410 (2020). | ✓ |
+| ARRIVE 2020 | Percie du Sert N et al. The ARRIVE guidelines 2.0: updated guidelines for reporting animal research. *PLoS Biol* 18, e3000410 (2020). | ✓ |
 | Abrams 2022 (INCF) | Abrams MB et al. A standards organization for open and FAIR neuroscience: the International Neuroinformatics Coordinating Facility. *Neuroinformatics* 20, 25–36 (2022). | ? |
+| W3C PROV 2013 | W3C Provenance Working Group. PROV-Overview: an overview of the PROV family of documents. W3C Working Group Note, 30 April 2013. https://www.w3.org/TR/prov-overview/ | ✓ (web resource) |
+| SPDX | Linux Foundation. SPDX License List. https://spdx.org/licenses/ | ✓ (web resource) |
+| Lawson 2021 | Lawson J et al. The Data Use Ontology to streamline responsible access to human biomedical datasets. *Cell Genomics* 1, 100028 (2021). doi:10.1016/j.xgen.2021.100028 | ✓ |
 
 ## Terminologies and ontologies
 

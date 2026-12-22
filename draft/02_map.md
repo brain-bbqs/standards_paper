@@ -86,6 +86,19 @@ When a file organization standard begins to define its own folder layout, or a d
 This can be the right choice, but it is best made deliberately and weighed against integrating an existing technology from the other layer, in the same way that a video platform usually adopts existing codecs rather than designing their own.
 For funders and program managers, the same view shows where investment in bridges between existing technologies can complement the development of new ones.
 
+## What the map leaves out
+
+Some standards that data sharing relies on are not drawn as layers, because they do not solve one of the six problems or because they apply across several layers.
+FAIRsharing, a registry of standards, likewise lists reporting guidelines and identifier schemas as types separate from models, formats, and terminologies [REF: Sansone 2019].
+Reporting guidelines, such as COBIDAS for MRI studies and ARRIVE for animal research, list what a study should report [REF: Nichols 2017 (COBIDAS); ARRIVE 2020]; the layers define where and in which form it is recorded.
+Common data elements, which define a minimal set of metadata shared across datasets, can act as bridges between datasets (Section 8).
+Archives usually assign persistent identifiers, such as DOIs, to datasets and provide the interfaces through which software retrieves data (level 5 in Table 2); identifiers for people (ORCID iDs) and for research resources (RRIDs [REF: Bandrowski 2016]) come from registries of their own.
+
+The map also does not show how a dataset changes or was derived from other data (versioning and provenance; Section 9), nor who may reuse it and on which terms (licences and data-use terms).
+Depending on the technology, licences and provenance are recorded for a file, a dataset, or an archive record (indicators R1.1 and R1.2 in Suppl. Table S1).
+Machine-readable standards exist for this information, such as W3C PROV [REF: W3C PROV 2013], SPDX identifiers for licences [REF: SPDX], and the Data Use Ontology [REF: Lawson 2021], and technologies on any layer can adopt them [TODO-C43].
+Standards and interfaces for computational models and simulations, such as NeuroML, SONATA, and PyNN, are outside our scope.
+
 ## Stakeholders shape standards
 
 Standards also differ in who drives them.
