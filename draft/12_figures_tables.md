@@ -148,7 +148,7 @@ Dedicated representations are generally preferable when available and appropriat
 ## Supplementary Table S1 — The RDA FAIR indicators by level of FAIRness and layer
 
 All 41 indicators of the RDA FAIR Data Maturity Model [REF: RDA FDMM 2020] (prefix "RDA-" omitted; M = metadata, D = data) with their RDA priority, the level of FAIRness (Table 2) that mainly adds each indicator, the layers that contribute (● primary, ○ supporting; columns 1–6 are the layers numbered as in Table 1: 1 data formats, 2 file organization, 3 dataset organization, 4 ontologies & terminologies, 5 data archives, 6 schema languages), and the closest FAIRsFAIR metric used by F-UJI (v0.8; prefix "FsF-" omitted; — none) [REF: FAIRsFAIR metrics v0.8].
-Primary / any contribution: (1) formats 2 / 4; (2) file organization 12 / 17; (3) dataset organization 9 / 19; (4) ontologies & terminologies 3 / 8; (5) archives 24 / 32; (6) schema languages 5 / 7.
+Primary / any contribution: (1) formats 2 / 4; (2) file organization 12 / 17; (3) dataset organization 9 / 20; (4) ontologies & terminologies 3 / 8; (5) archives 24 / 32; (6) schema languages 5 / 7.
 Level 5 indicators (F, A, R1.1, R1.2) are met when an archive publishes the record; F2 and R1.2 also rely on content from levels 2–3.
 *Draft; to be checked with a FAIR expert* [TODO-C6].
 
@@ -189,8 +189,8 @@ Level 5 indicators (F, A, R1.1, R1.2) are met when an archive publishes the reco
 | R1.1-01M | Metadata includes the licence | essential | 5 |  |  | ○ |  | ● |  | Archive licence; BIDS `License` field | R1.1-01M |
 | R1.1-02M | Metadata refers to a standard reuse licence | important | 5 |  |  |  |  | ● |  | Standard licences (e.g., CC0, CC-BY) | R1.1-01M |
 | R1.1-03M | Metadata refers to a machine-understandable reuse licence | important | 5 |  |  |  |  | ● |  | Licence as SPDX identifier or URI | R1.1-01M |
-| R1.2-01M | Provenance according to community-specific standards | important | 5 |  | ● | ● |  | ○ |  | NWB source and processing metadata; BIDS `GeneratedBy` and derivatives | R1.2-01M |
-| R1.2-02M | Provenance according to a cross-domain language | useful | 5 |  |  |  | ○ | ○ | ● | PROV-based models (W3C PROV, NIDM) | R1.2-01M |
+| R1.2-01M | Provenance according to community-specific standards | important | 5 |  | ● | ● |  | ○ |  | NWB source and processing metadata; BIDS `GeneratedBy`, `SourceDatasets`, and derivatives | R1.2-01M |
+| R1.2-02M | Provenance according to a cross-domain language | useful | 5 |  |  | ○ | ○ | ○ | ● | PROV-based models (W3C PROV, NIDM; BIDS-Prov, proposed as BEP028) | R1.2-01M |
 | R1.3-01M | Metadata complies with a community standard | essential | 3 |  | ● | ● |  | ○ | ○ | Dataset and file metadata follow BIDS, Psych-DS, or NWB | R1.3-01M |
 | R1.3-02M | Metadata expressed in a machine-understandable community standard | essential | 3 |  | ● | ● |  |  | ● | Validators check metadata against the standard's schema | R1.3-01M |
 | R1.3-01D | Data complies with a community standard | essential | 2 |  | ● | ○ |  |  |  | Files follow NWB, OME-Zarr, or other file organization standards | R1.3-02D |
