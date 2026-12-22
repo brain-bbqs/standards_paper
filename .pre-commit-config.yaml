@@ -32,6 +32,6 @@ repos:
     rev: v2.4.3
     hooks:
       - id: codespell
-        # Author initials (Lawrence ND, Nichols TE) and a DOI (j.patter) in draft/13_references.md
-        args: [--ignore-words-list, "nd,te,patter"]
+        # Author initials (Lawrence ND, Nichols TE), a surname (Tye KM) and a DOI (j.patter) in draft/13_references.md
+        args: [--ignore-words-list, "nd,te,tye,patter"]
         exclude: ^knowledge_graph/data/harvested/  # text harvested from registries
