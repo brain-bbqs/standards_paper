@@ -11,6 +11,7 @@ Limit for a Perspective is typically ~60 references (verify with the journal).
 | Wilkinson 2016 | Wilkinson MD et al. The FAIR Guiding Principles for scientific data management and stewardship. *Sci Data* 3, 160018 (2016). | ✓ |
 | Gorgolewski 2016 | Gorgolewski KJ et al. The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments. *Sci Data* 3, 160044 (2016). | ✓ |
 | Poldrack 2024 | Poldrack RA et al. The past, present, and future of the brain imaging data structure (BIDS). *Imaging Neurosci* 2, 1–19 (2024). doi:10.1162/imag_a_00103 | ✓ (from poster) |
+| Rokem 2025 | Rokem A, Mandava V, Cristea N, Tambay A, Bouchard K, Berys-Gonzalez C, Connolly A. Open-source models for development of data and metadata standards. *Patterns* 6(7), 101316 (2025). doi:10.1016/j.patter.2025.101316 | ? (bibliographic details checked against PubMed Central 2026-12-22; read the full text before submission) |
 | Teeters 2015 | Teeters JL et al. Neurodata Without Borders: creating a common data format for neurophysiology. *Neuron* 88, 629–634 (2015). | ✓ |
 | Rübel 2022 | Rübel O et al. The Neurodata Without Borders ecosystem for neurophysiological data science. *eLife* 11, e78362 (2022). | ✓ (from poster) |
 | Rübel 2019 (HDMF) | Tritt AJ, Rübel O et al. HDMF: Hierarchical Data Modeling Framework for modern science data standards. *IEEE BigData* (2019). | ? |

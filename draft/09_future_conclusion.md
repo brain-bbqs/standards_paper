@@ -26,7 +26,10 @@ Three needs cut across these directions.
 - **Education and training**, so that researchers know which standards to use and how, and so that the next generation of developers understands the ecosystem rather than a single tool.
 - **Outreach and community engagement**, so that requirements from new communities, such as the many species and behavior types in BBQS, reach standards developers early.
 - **Maintenance and support**, because standards, validators, converters, and archives are research infrastructure that must be maintained over decades, while the software around them changes much faster.
-  Sustained investment in the people who maintain and integrate these resources, and in the integration *between* standards, is a scientific need in its own right [TODO-C31].
+  Sustained investment in the people who maintain and integrate these resources, and in the integration *between* standards, is a scientific need in its own right [REF: Poldrack 2024; Rokem 2025] [TODO-C31].
+  Standards themselves change, so data should record which version of a standard they follow, as BIDS datasets and NWB files do.
+  Changes that make existing data invalid are easier to absorb when they are collected in an occasional major version, as proposed for BIDS 2.0 [REF: Poldrack 2024].
+  They are easier still when tools convert existing data, and in a standard defined in a schema language (Section 2) such tools can share one source with the validator and documentation [TODO-C46].
 
 # 10. Conclusion
 
