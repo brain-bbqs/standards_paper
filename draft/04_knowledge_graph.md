@@ -6,23 +6,23 @@ The map describes the layers of the ecosystem, but FAIR data depend on how techn
 To see where these connections exist, we compiled a knowledge graph of the ecosystem (Fig. 3; Methods).
 Its nodes are 72 technologies taken from the map, from the BBQS guideline, and from the standards that BBQS projects report.
 Each node is assigned to a layer and to the research community in which it originated, such as neurophysiology, neuroimaging, microscopy, behavior, or psychology, or to shared, domain-agnostic infrastructure such as HDF5, JSON, and cross-species ontologies.
-Its edges are 122 typed relationships, for example that NWB *uses the format* HDF5, that BIDS *organizes* EEG data in EDF, or that DANDI *accepts* NWB.
+Its edges are 124 typed relationships, for example that NWB *uses the format* HDF5, that BIDS *organizes* EEG data in EDF, or that DANDI *accepts* NWB.
 They come from expert curation, documented with their source, and from the RRID and FAIRsharing registries [REF: Bandrowski 2016; Sansone 2019].
-Together, these relationships connect 110 pairs of technologies, which we call connections.
+Together, these relationships connect 112 pairs of technologies, which we call connections.
 A pair can be linked by several relationships, as BIDS and NWB are, but counts as one connection.
 Each connection is classified by whether it links different layers and whether it links different communities.
 Fig. 3 draws the graph with layers as rows and communities as columns, so that connections between layers run vertically and connections between communities run across the columns.
 
 Three patterns stand out [TODO-C25].
 
-**Connections between layers are the norm.** Four in five connections (88 of 110) link technologies in different layers, for example a file organization standard and the format it uses, or an archive and the standards it accepts.
+**Connections between layers are the norm.** Four in five connections (90 of 112) link technologies in different layers, for example a file organization standard and the format it uses, or an archive and the standards it accepts.
 Within each community, the vertical stack from archive to bytes is well connected, which is what allows datasets in that community to reach the higher levels of FAIRness in Table 2.
 
-**Shared infrastructure ties the ecosystem together.** Almost half of all connections (52 of 110) link a domain-specific technology to shared infrastructure, such as a data format, a schema language, or a cross-species ontology like the NCBI Taxonomy.
+**Shared infrastructure ties the ecosystem together.** Almost half of all connections (52 of 112) link a domain-specific technology to shared infrastructure, such as a data format, a schema language, or a cross-species ontology like the NCBI Taxonomy.
 These shared layers are where the communities already meet, and they are the natural foundation for further integration.
 
-**Bridges between communities are concentrated in a few hubs.** Of the 58 connections between domain-specific technologies, 26 link technologies from different communities.
-Twenty-three of these 26 involve one of only four technologies, namely BIDS, NWB, HED, and the EMBER archive, and BIDS alone takes part in 14.
+**Bridges between communities are concentrated in a few hubs.** Of the 60 connections between domain-specific technologies, 27 link technologies from different communities.
+Twenty-four of these 27 involve one of only four technologies, namely BIDS, NWB, HED, and the EMBER archive, and BIDS alone takes part in 15.
 BIDS, which began in neuroimaging, now organizes EEG, MEG, iEEG, microscopy, motion, and NWB data.
 HED, which began in EEG, is used by BIDS, NWB, and several archives.
 EMBER accepts NWB, BIDS, Psych-DS, and the DANDI layout.

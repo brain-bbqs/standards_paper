@@ -69,7 +69,7 @@ Suppl. Table S1 maps the levels and layers to the indicators of the RDA FAIR Dat
 
 ![Fig. 3 draft](../figures/fig3_knowledge_graph/fig3_knowledge_graph.png)
 
-Knowledge graph of 72 technologies (nodes) and the 110 connections between them (edges; one line per pair of technologies, which may be linked by several relationships), drawn with the six layers as rows and the community in which each technology originated as columns; shared, domain-agnostic infrastructure (general, cross-species biology) is on the right.
+Knowledge graph of 72 technologies (nodes) and the 112 connections between them (edges; one line per pair of technologies, which may be linked by several relationships), drawn with the six layers as rows and the community in which each technology originated as columns; shared, domain-agnostic infrastructure (general, cross-species biology) is on the right.
 Edges are styled by scope: relationships between communities (red), within a community (grey), and with shared infrastructure (dashed).
 Dots mark relationships also recorded in a registry (RRID or FAIRsharing).
 Bridges between communities concentrate on BIDS, NWB, HED, and EMBER.

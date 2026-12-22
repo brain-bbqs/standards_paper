@@ -1,7 +1,7 @@
 # Knowledge graph — open issues and TODO
 
 *Status as of 2026-10-09.
-The graph has 72 nodes and 122 edges (undirected relations counted once); see `output/stats.md` and `output/gaps.md` (`ecokg report`).
+The graph has 72 nodes and 124 edges (undirected relations counted once); see `output/stats.md` and `output/gaps.md` (`ecokg report`).
 Items are ordered by how much they affect the paper's Section 4 and Fig. 3 ("bridges between communities concentrate in a few hubs").
 Paper-level decisions and claims that depend on this list are tracked in `../plan/TODO.md` (D10, C25, C26, F5).*
 
@@ -21,7 +21,7 @@ Everything that waits on a person, in one place; details are in the sections ref
 **Reviews**
 - [ ] Figure draft: `../figures/fig3_knowledge_graph/fig3_knowledge_graph.pdf` (strict; paper Fig. 3) and `../figures/alternates/kg_lenient_community_rule/kg_lenient_community_rule.pdf` (lenient; not in the paper); rebuild with `make figures` from the paper root — layout, misplaced nodes, missing bridges (3).
 - [ ] Home community of the 21 multi-community nodes (1.2).
-- [ ] All 101 curated edges (`verified: false`) and node layers/kinds, by domain experts (1.3).
+- [ ] All 103 curated edges (`verified: false`) and node layers/kinds, by domain experts (1.3).
 - [ ] FAIRsharing matches to confirm: OME-Zarr → NGFF, TSV/CSV → CSV; NeMO (rejected match) (2.1).
 - [ ] "BIDS extends NWB" in FAIRsharing: confirm with NWB/BIDS maintainers (2.3).
 - [ ] Draft edges added 2026-10-09: InterLex extends NeuroLex; openMINDS → Waxholm, → Allen CCF; HCP-MMP → NIfTI (2.4, 2.5).
