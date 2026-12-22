@@ -108,6 +108,8 @@ edges:
   - {source: odc_tbi, target: cde, relation: uses_terminology, provenance: poster, evidence: "Poster archive table: ODC-TBI uses Common Data Elements.", confidence: high, verified: false}
   - {source: odc_sci, target: cde, relation: uses_terminology, provenance: poster, evidence: "Poster: SCI Common Data Elements.", confidence: medium, verified: false}
   - {source: gin, target: nix, relation: accepts, provenance: expert, evidence: "GIN (G-Node) hosts NIX/odML data; general-purpose otherwise.", confidence: medium, verified: false}
+  - {source: gin, target: nwb, relation: accepts, provenance: expert, evidence: "GIN is a generic, format-agnostic (git-annex based) archive: it accepts NWB data, not only NIX.", confidence: high, verified: false}
+  - {source: gin, target: bids, relation: accepts, provenance: expert, evidence: "GIN is a generic, format-agnostic (git-annex based) archive: it accepts BIDS datasets, not only NIX.", confidence: high, verified: false}
   - {source: nda, target: cde, relation: uses_terminology, provenance: expert, evidence: "NDA data dictionaries / data structures function as CDEs.", confidence: medium, verified: false}
 
   # ----------------------------------------------------------- ontologies & schema languages
