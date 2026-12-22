@@ -36,7 +36,7 @@ Limit for a Perspective is typically ~60 references (verify with the journal).
 | LinkML | Moxon S et al. LinkML: an open data modeling framework. (year/venue?) | ? |
 | openMINDS | openMINDS paper (Zehl L et al.?) | — |
 | NIX / odML | Grewe J et al. A bottom-up approach to data annotation in neurophysiology. *Front Neuroinform* 5, 16 (2011) (odML); NIX citation? | ? |
-| Halchenko 2021 | Halchenko YO et al. DataLad: distributed system for joint management of code, data, and their relationship. *J Open Source Softw* 6, 3262 (2021). | ✓ (if cited) |
+| Halchenko 2021 | Halchenko YO et al. DataLad: distributed system for joint management of code, data, and their relationship. *J Open Source Softw* 6, 3262 (2021). doi:10.21105/joss.03262 | ✓ |
 
 ## Archive sizes and consortia (added 2026-10-09)
 
@@ -63,6 +63,16 @@ Limit for a Perspective is typically ~60 references (verify with the journal).
 | Sun 2022 | Sun C, Emonet V, Dumontier M. A comprehensive comparison of automated FAIRness evaluation tools. *SWAT4HCLS 2022*, CEUR Workshop Proceedings 3127, 44–53 (2022). | ✓ |
 | Lawrence 2017 | Lawrence ND. Data readiness levels. arXiv:1705.02245 (2017). | ? (arXiv number) |
 | Mankins 1995 | Mankins JC. Technology readiness levels. NASA white paper (1995). | ? |
+
+## Versioning, provenance, and reproducibility (Sections 3 and 9)
+
+| Key | Reference | Status |
+|---|---|---|
+| Barker 2022 | Barker M et al. Introducing the FAIR Principles for research software. *Sci Data* 9, 622 (2022). doi:10.1038/s41597-022-01710-x | ✓ |
+| Wilkinson 2025 | Wilkinson SR et al. Applying the FAIR Principles to computational workflows. *Sci Data* 12, 328 (2025). doi:10.1038/s41597-025-04451-9 | ✓ |
+| Soiland-Reyes 2022 | Soiland-Reyes S et al. Packaging research artefacts with RO-Crate. *Data Science* 5, 97–138 (2022). doi:10.3233/DS-210053 | ✓ |
+| Hanke 2018 | Hanke M et al. YODA: YODA's organigram on data analysis. Poster, F1000Research (2018). doi:10.7490/f1000research.1116363.1 | ? (shown at OHBM 2018; the author order differs between Crossref and the poster, check before writing it out) |
+| LINDI | LINDI (Linked Data Interface): index files for efficient remote access to NWB and other HDF5 files. https://github.com/NeurodataWithoutBorders/lindi | — (citation to be chosen with the NWB team) |
 
 ## Classifications of standards (for D8)
 

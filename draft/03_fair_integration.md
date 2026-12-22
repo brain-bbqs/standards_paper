@@ -43,13 +43,18 @@ File and dataset organization standards are defined in schema languages, which m
 Schema languages therefore do not add a level of their own but make levels 2 and 3 verifiable.
 These validators are also the only way to check whether data actually have the structure, units, timing, and metadata that a standard requires; general FAIR assessments can test only whether data follow a community standard [TODO-C38].
 
-Two caveats apply.
+Three caveats apply.
 First, the levels describe a typical path, not a strict sequence.
 Levels 2 and 3 complement each other.
 In a BIDS dataset of NIfTI images, for example, much of the metadata lives in dataset-level sidecar files rather than inside the images.
 Depositing an opaque file in a general-purpose repository makes it findable and accessible but not interoperable or reusable, which is why formal assessments score each principle separately.
 Second, the levels describe data, not the standards themselves.
 The maturity of a standard, including its specification, tools, validators, and adoption, is a separate question that technology readiness scales are better suited to [TODO-C34].
+Third, the levels describe how well data can be found and reused, not whether a result obtained from them can be reproduced.
+Provenance at level 5 says where data came from, but need not include the code, parameters, and software environment needed to compute a result again.
+FAIR principles adapted to research software and to computational workflows set out how to make that code findable and reusable [REF: Barker 2022; Wilkinson 2025].
+Approaches such as RO-Crate keep data, code, and environment together as one research object [REF: Soiland-Reyes 2022; Hanke 2018].
+Both complement the levels rather than add a sixth [TODO-C44].
 
 Read from top to bottom, Table 2 shows that each step up requires technologies from an additional layer of the map.
 A format alone reaches level 1, a file organization standard is needed for level 2, a dataset organization standard for level 3, terminologies and ontologies for level 4, and an archive for level 5.

@@ -6,8 +6,13 @@ Looking beyond the current gaps, we see five scientific directions that will sha
 
 **Living data.** Data are increasingly updated and extended throughout their lifecycle, from acquisition through analysis to publication and reuse, with new annotations, re-processed versions, and corrected metadata.
 Standards need to support provenance, modular data that can be extended without rewriting files, incremental metadata, and integration with analysis tools and pipelines.
+Each version of a dataset also needs its own identifier, so that an analysis can cite the exact data it used.
+DANDI and OpenNeuro, for example, give each published version its own DOI [REF: DANDI docs; Markiewicz 2021].
+Derived data can then be kept as datasets of their own that record which version of their inputs they came from, as the BIDS `SourceDatasets` field allows, so that inputs and derived data can be updated and cited separately [REF: BIDS v1.11; Hanke 2018] [TODO-C45].
 
 **Data reuse at scale.** Analysis of many datasets at once, including by AI systems, requires data that can be accessed remotely and in parts, virtual datasets that combine files without copying them, and better curation and quality control.
+Formats that store data in separately readable chunks, such as Zarr and OME-Zarr, support this remote and partial access [REF: Moore 2021], and index files such as LINDI make it more efficient for existing HDF5-based NWB files [REF: LINDI].
+Tools that link datasets by version, such as DataLad, let datasets be combined into larger collections without copying the data [REF: Halchenko 2021].
 Ontology annotation becomes essential when no human reads every dataset [TODO-C29].
 
 **Integration across modalities and archives.** As in BBQS, experiments increasingly combine modalities from different communities, and the resulting data are often distributed across specialized archives, as in BICCN and BICAN (Section 3).
