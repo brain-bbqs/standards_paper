@@ -17,7 +17,7 @@ Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below
 
 | Section | Open items | Blocking submission? |
 |---|---|---|
-| 1. Decisions | D2, D4, D5, D8, D9, D10, D11 | D4, D8, D10, D11 |
+| 1. Decisions | D2, D4, D5, D8, D9, D10, D11, D12 | D4, D8, D10, D11, D12 |
 | 2. Actions | A1–A8, S1–S6 | A1, A2, A4, A5, A6, S1–S5 |
 | 3. Figures | F2–F6 | all |
 | 4. Claims | C1–C38 (38) | all, before submission |
@@ -56,6 +56,11 @@ Knowledge-graph issues: `knowledge_graph/TODO.md` (summarized in section 5 below
   *(OR, YOH, core)*.
   Section 2 now says, within dataset organization standards (layer 3), that one BIDS dataset can hold several experiments of a study, that since v1.10.1 a BIDS study dataset keeps it together with its source and derived data, and that experiments kept as separate datasets, in different standards or archives, are not covered.
   The alternative, raised in the reviews of PRs #20 and #24, is a separate "study/project organization" layer for that cross-dataset level (EMBER projects, DANDI schema, BIDS study datasets), which would also let the paper name the lack of standards for organizing data across datasets and archives; it would change Fig. 1, Tables 1–3, the knowledge graph, and Fig. 5 (D8).
+- [ ] **D12 — Fig. 3 shows more than Section 4 counts** *(OR, YOH, NeuroSchema team)*.
+  Fig. 3 is now NeuroSchema's drawing of the graph (issue #11): 111 resources and 178 connections, of which 72 and 112 are our graph (the other 39 resources come from the NeuroSchema catalog and the other 66 connections from its automated evaluation; 11 of these link two technologies of our graph).
+  Section 4 still reports our graph, and the figure does not mark which resources are ours.
+  Of the bridges between communities, 24 of 27 involve BIDS, NWB, HED, or EMBER in our graph, but 24 of 36 in the figure, where NBO has as many bridges as EMBER; Section 8 cites Fig. 3 for these hubs.
+  Options: keep both and say so in the legend (current text); ask NeuroSchema for a figure limited to our graph, or one that marks it; or report Section 4 on the merged graph.
 
 ## 2. Actions (open)
 
@@ -107,7 +112,8 @@ Rebuild generated figures with `make figures`.
 - [ ] **F3** Final artwork for Fig. 2 (FAIR staircase, `figures/fig2_fair_levels/`) and Fig. 5 (BBQS stack, `figures/fig5_bbqs_stack/`); design drafts exist for both *(designer)*.
 - [ ] **F4** Review Fig. 4 (`figures/fig4_bbqs_data/fig4_bbqs_data.pdf`): keep the species panel? show "exploratory behavior" (no guideline entry) as a gap?
   *(OR, core)*.
-- [ ] **F5** Polish Fig. 3 (`figures/fig3_knowledge_graph/`): label collisions, how to show shared infrastructure edges, colour-blind palette; after D10 and edge verification *(Claude, then OR)*.
+- [ ] **F5** Fig. 3 comes from neuroschema.org since 2026-12-23 (`bbqs-standards/content/guidelines/figures/neuroschema-ecosystem.svg`; update with `make figures` in `bbqs-standards`, then move the submodule).
+  Open: the figure is 3.7 times as wide as it is high, so its labels come out at about 1.4 pt at page width and would stay below 2 pt on a landscape page (readable only by zooming in the PDF); it needs a more compact layout or larger labels from NeuroSchema, or a figure limited to our graph (D12); colour-blind palette; whether our own drawing (`figures/fig3_knowledge_graph/`, `make fig3`) becomes a supplementary figure or is dropped; after D10, D12, and edge verification *(Claude, then OR)*.
 - [ ] **F6** Shorten legends to ≤350 words in total; sans-serif fonts, white backgrounds *(Claude)*.
 - [ ] **F7** Review the Fig. 2 design draft (`figures/fig2_fair_levels/fig2_fair_levels_design.pptx`): staircase only, steps styled and numbered like Fig. 1, climbing arrow and summit flag; check the FAIR principles per step (definitions in the speaker notes; the RDA mapping is only in Suppl. Table S1) *(OR)*.
 - [ ] **F9** Re-export the PNG previews of Fig. 1 and Fig. 2 from PowerPoint after the layer renumbering (the .pptx files are updated; the PNGs still show the old numbers) *(OR)*.

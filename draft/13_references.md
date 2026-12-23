@@ -33,6 +33,7 @@ Limit for a Perspective is typically ~60 references (verify with the journal).
 | Robbins 2022 | Robbins K et al. Building FAIR functionality: annotating events in time series data using Hierarchical Event Descriptors (HED). *Neuroinformatics* 20, 463–481 (2022). | ? |
 | Sansone 2019 | Sansone S-A et al. FAIRsharing as a community approach to standards, repositories and policies. *Nat Biotechnol* 37, 358–367 (2019). | ✓ |
 | Bandrowski 2016 | Bandrowski A et al. The Resource Identification Initiative: a cultural shift in publishing. *J Comp Neurol* 524, 8–22 (2016). | ✓ |
+| NeuroSchema | NeuroSchema: a curated catalog of neuroscience ontologies, schemas, vocabularies, and data standards, with an automated evaluation and the ecosystem graph. https://neuroschema.org (source: https://github.com/sensein/neuroschema) | — (web resource; a manuscript is in progress, ask the NeuroSchema team how to cite it) |
 | LinkML | Moxon S et al. LinkML: an open data modeling framework. (year/venue?) | ? |
 | openMINDS | openMINDS paper (Zehl L et al.?) | — |
 | NIX / odML | Grewe J et al. A bottom-up approach to data annotation in neurophysiology. *Front Neuroinform* 5, 16 (2011) (odML); NIX citation? | ? |
