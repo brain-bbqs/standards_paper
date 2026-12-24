@@ -11,7 +11,7 @@ Figure legends must total ≤350 words (F6).
 | Table 1 | Layer definitions | 2 | draft (below) | poster table |
 | Fig. 2 | Levels of FAIRness as a staircase, with the layer that adds each level | 3 | design draft (PowerPoint) | `figures/fig2_fair_levels/` |
 | Table 2 | Levels of FAIRness, the layers that enable them, and the FAIR principles they address | 3 | draft (below) | |
-| Fig. 3 | Ecosystem knowledge graph (layers × communities) | 4 | draft | `figures/fig3_knowledge_graph/` (`make fig3`) |
+| Fig. 3 | Ecosystem knowledge graph (layers × communities) | 4 | draft (SVG from neuroschema.org) | `bbqs-standards/content/guidelines/figures/neuroschema-ecosystem.svg`; our own drawing of the graph: `figures/fig3_knowledge_graph/` (`make fig3`) |
 | Fig. 4 | BBQS data: (a) species, (b) modalities, (c) behaviors × guideline coverage | 5, 8 | draft | `figures/fig4_bbqs_data/` (`make fig4`) |
 | Fig. 5 | BBQS standards stack on the map | 6 | design draft (SVG) | `bbqs-standards/content/guidelines/figures/bbqs-standards-stack.svg` (`figures/fig5_bbqs_stack/`) |
 | Table 3 | Recommended standards by BBQS data type | 7 | draft (below) | BBQS guideline |
@@ -67,12 +67,15 @@ Suppl. Table S1 maps the levels and layers to the indicators of the RDA FAIR Dat
 
 ## Fig. 3 — Connections in the ecosystem
 
-![Fig. 3 draft](../figures/fig3_knowledge_graph/fig3_knowledge_graph.png)
+![Fig. 3](../bbqs-standards/content/guidelines/figures/neuroschema-ecosystem.svg)
 
-Knowledge graph of 72 technologies (nodes) and the 112 connections between them (edges; one line per pair of technologies, which may be linked by several relationships), drawn with the six layers as rows and the community in which each technology originated as columns; shared, domain-agnostic infrastructure (general, cross-species biology) is on the right.
-Edges are styled by scope: relationships between communities (red), within a community (grey), and with shared infrastructure (dashed).
-Dots mark relationships also recorded in a registry (RRID or FAIRsharing).
-Bridges between communities concentrate on BIDS, NWB, HED, and EMBER.
+The neuroscience data standards ecosystem as drawn by NeuroSchema (retrieved on 2026-12-24; current version at <https://neuroschema.org/ecosystem/>) [REF: NeuroSchema].
+It contains the 72 technologies and 112 connections of our knowledge graph; NeuroSchema adds 39 resources from its catalog and 66 connections, found by its automated evaluation, in which one resource imports or reuses another.
+Rows are the six layers, and columns are the communities in which the resources originated; shared, domain-agnostic infrastructure (general, cross-species biology) is on the right.
+Lines are styled by scope: connections between communities (red), within a community (grey), and with shared infrastructure (dashed).
+Filled circles are resources in the NeuroSchema catalog (23 of the 62 are also in our graph); open circles are technologies of our graph that are not in it.
+In the PDF, each resource links to its view on neuroschema.org.
+In our graph, bridges between communities concentrate on BIDS, NWB, HED, and EMBER.
 
 ## Fig. 4 — BBQS data and standards coverage
 
@@ -150,6 +153,7 @@ Dedicated representations are generally preferable when available and appropriat
 All 41 indicators of the RDA FAIR Data Maturity Model [REF: RDA FDMM 2020] (prefix "RDA-" omitted; M = metadata, D = data) with their RDA priority, the level of FAIRness (Table 2) that mainly adds each indicator, the layers that contribute (● primary, ○ supporting; columns 1–6 are the layers numbered as in Table 1: 1 data formats, 2 file organization, 3 dataset organization, 4 ontologies & terminologies, 5 data archives, 6 schema languages), and the closest FAIRsFAIR metric used by F-UJI (v0.8; prefix "FsF-" omitted; — none) [REF: FAIRsFAIR metrics v0.8].
 Primary / any contribution: (1) formats 2 / 4; (2) file organization 12 / 17; (3) dataset organization 9 / 19; (4) ontologies & terminologies 3 / 8; (5) archives 24 / 32; (6) schema languages 5 / 7.
 Level 5 indicators (F, A, R1.1, R1.2) are met when an archive publishes the record; F2 and R1.2 also rely on content from levels 2–3.
+The indicators apply to datasets, not to the standards themselves; for the ontologies, schemas, and data standards in its catalog, NeuroSchema publishes automated scores for the FAIR principles, ontology quality, maintenance, and adoption (<https://neuroschema.org/evaluation/>) [REF: NeuroSchema].
 *Draft; to be checked with a FAIR expert* [TODO-C6].
 
 | Indicator | Short text | Priority | Level | 1 | 2 | 3 | 4 | 5 | 6 | How the layers contribute | FAIRsFAIR metric |

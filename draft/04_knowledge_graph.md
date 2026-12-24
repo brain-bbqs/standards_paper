@@ -12,6 +12,8 @@ Together, these relationships connect 112 pairs of technologies, which we call c
 A pair can be linked by several relationships, as BIDS and NWB are, but counts as one connection.
 Each connection is classified by whether it links different layers and whether it links different communities.
 Fig. 3 draws the graph with layers as rows and communities as columns, so that connections between layers run vertically and connections between communities run across the columns.
+The figure is drawn by NeuroSchema, a catalog of neuroscience ontologies, schemas, and data standards that combines our graph with its own entries; its website shows the current version [REF: NeuroSchema].
+The counts in this section refer to our graph only.
 
 Three patterns stand out [TODO-C25].
 
