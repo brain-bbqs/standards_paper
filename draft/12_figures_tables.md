@@ -69,7 +69,7 @@ Suppl. Table S1 maps the levels and layers to the indicators of the RDA FAIR Dat
 
 ![Fig. 3](../bbqs-standards/content/guidelines/figures/neuroschema-ecosystem.svg)
 
-The neuroscience data standards ecosystem as drawn by NeuroSchema (retrieved on 2026-12-23; current version at <https://neuroschema.org/ecosystem/>) [REF: NeuroSchema].
+The neuroscience data standards ecosystem as drawn by NeuroSchema (retrieved on 2026-12-24; current version at <https://neuroschema.org/ecosystem/>) [REF: NeuroSchema].
 It contains the 72 technologies and 112 connections of our knowledge graph; NeuroSchema adds 39 resources from its catalog and 66 connections, found by its automated evaluation, in which one resource imports or reuses another.
 Rows are the six layers, and columns are the communities in which the resources originated; shared, domain-agnostic infrastructure (general, cross-species biology) is on the right.
 Lines are styled by scope: connections between communities (red), within a community (grey), and with shared infrastructure (dashed).

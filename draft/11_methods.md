@@ -29,7 +29,7 @@ Registry relation labels were mapped to the same relation types, and undirected 
 Results are reported per **connection**, that is, per pair of technologies linked by at least one relationship, because a pair may be linked by several relationships of different types; the statistics report also gives counts per relationship.
 Each connection is classified by **layer span** (within or across layers) and **community scope** (within or across home communities, or *shared* when one end is domain-agnostic infrastructure such as HDF5 or a cross-species ontology).
 Code and data are available as the `ecokg` package [REF: Zenodo DOI, TODO-A6] [TODO-C25, C26].
-Fig. 3 is the figure of the whole ecosystem graph published by NeuroSchema (<https://neuroschema.org/ecosystem/figure/all.svg>, retrieved on 2026-12-23; the date printed in the figure is that of NeuroSchema's latest evaluation run) [REF: NeuroSchema].
+Fig. 3 is the figure of the whole ecosystem graph published by NeuroSchema (<https://neuroschema.org/ecosystem/figure/all.svg>, retrieved on 2026-12-24; the date printed in the figure is that of NeuroSchema's latest evaluation run) [REF: NeuroSchema].
 NeuroSchema keeps a copy of our graph (synchronized on 2026-12-22) and matches its technologies to the entries of its own catalog.
 It adds its other entries, which it assigns to layers and communities itself, and the import and reuse relations found by its automated evaluation.
-We added to the figure a link from each resource to its view on neuroschema.org; the figure and the rule that retrieves it are in the `bbqs-standards` repository.
+Each resource in the figure links to its view on neuroschema.org; the copy used here and the rule that retrieves it are in the `bbqs-standards` repository.
